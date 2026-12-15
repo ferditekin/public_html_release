@@ -1,29 +1,29 @@
-PROJECTs Folders:
- 0$ ~/
- 1$ ~/Hyper Plane Development Studio
- 1$ ~/Hyper Plane Development Studio/... (DOWNLINK, UPLINK, Global)
- 2$ ~/Geospatial Space Graphics
- 2$ ~/Geospatial Space Graphics/... (DOWNLINK, Uplink, Global)
- 3$ ~/public_html/Multilingual Web Platforms/Frameworks (COMPLETE)
- 3$ ~/public_html/... (Downlink, UPLINK, GLOBAL)
- $4 ~/public/mtbf/MTBF Realiability Calculation Systems
- $4 ~/public/mtbf/... (Downlink, UPLINK, GLOBAL)
- $5 ~/public/refund/REFUND Taxs Redemption (COMPLETE)
- $5 ~/public/refund/... (Downlink, UPLINK, GLOBAL)
- $6 ~/public/transport/TRANSPORT Contracted Transportations Agreement
- $6 ~/public/transport/... (Downlink, UPLINK, GLOBAL)
- $7 ~/public/shopping/SHOPPING Basket (COMPLETE)
- $7 ~/public/shopping/... (Downlink, UPLINK, GLOBAL)
-
-PROJECTs NAME:
- 1. Hyper Plane Development Studio
- 2. Geospatial Space Graphics
- 3. Multilingual Web Platforms/Frameworks (update complete)
- 4. MTBF Realiability Calculation Systems
- 5. REFUND Taxs Redemption (update  complete)
- 6. TRANSPORT Contracted Transportations Agreement
- 7. SHOPPING Basket (update complete)
-
-PROJECTs DETAILs:
+PROJECTs Folders: 
+ 0$ ~/ 
+ 1$ ~/Hyper Plane Development Studio 
+ 1$ ~/Hyper Plane Development Studio/... (DOWNLINK, UPLINK, Global) 
+ 2$ ~/Geospatial Space Graphics 
+ 2$ ~/Geospatial Space Graphics/... (DOWNLINK, Uplink, Global)  
+ 3$ ~/public_html/Multilingual Web Platforms/Frameworks (COMPLETE) 
+ 3$ ~/public_html/... (Downlink, UPLINK, GLOBAL) 
+ $4 ~/public/mtbf/MTBF Realiability Calculation Systems 
+ $4 ~/public/mtbf/... (Downlink, UPLINK, GLOBAL) 
+ $5 ~/public/refund/REFUND Taxs Redemption (COMPLETE) 
+ $5 ~/public/refund/... (Downlink, UPLINK, GLOBAL) 
+ $6 ~/public/transport/TRANSPORT Contracted Transportations Agreement 
+ $6 ~/public/transport/... (Downlink, UPLINK, GLOBAL) 
+ $7 ~/public/shopping/SHOPPING Basket (COMPLETE) 
+ $7 ~/public/shopping/... (Downlink, UPLINK, GLOBAL) 
+ 
+PROJECTs NAME: 
+ 1. Hyper Plane Development Studio 
+ 2. Geospatial Space Graphics 
+ 3. Multilingual Web Platforms/Frameworks (update complete) 
+ 4. MTBF Realiability Calculation Systems 
+ 5. REFUND Taxs Redemption (update  complete) 
+ 6. TRANSPORT Contracted Transportations Agreement 
+ 7. SHOPPING Basket (update complete) 
+ 
+PROJECTs DETAILs: 
  All my projects have a multilingual publishing infrastructure. It has its own interdisciplinary. It has an all infrastructures (My CORE FRAMEWORKs) that I developed myself. Please contact me for the DATABASEs files. 
 

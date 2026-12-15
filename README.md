@@ -1,3 +1,8 @@
+PROJECTs CREATOR:
+ Ferdi Tekin
+ Computer Engineer, BSc, MSc. 
+ 
+ 
 PROJECTs Folders:   
  0$ ~/ WORKSPACEs  
  0$ ~/ WORKSPACEs  

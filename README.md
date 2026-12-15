@@ -1,6 +1,7 @@
 PROJECTs CREATOR: 
- Ferdi Tekin 
- Computer Engineer, BSc, MSc. 
+ * Ferdi Tekin 
+ * Computer Engineer, BSc, MSc. 
+ * Date: 2003 to 2026 
  
  
 PROJECTs Folders:   

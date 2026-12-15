@@ -1,18 +1,30 @@
 PROJECTs Folders: 
- 0$ ~/ 
- 1$ ~/Hyper Plane Development Studio 
+ 0$ ~/1$ ~/Hyper Plane Development Studio 
+ 
  1$ ~/Hyper Plane Development Studio/... (DOWNLINK, UPLINK, Global) 
+ 
  2$ ~/Geospatial Space Graphics 
+ 
  2$ ~/Geospatial Space Graphics/... (DOWNLINK, Uplink, Global)  
+ 
  3$ ~/public_html/Multilingual Web Platforms/Frameworks (COMPLETE) 
+ 
  3$ ~/public_html/... (Downlink, UPLINK, GLOBAL) 
+ 
  $4 ~/public/mtbf/MTBF Realiability Calculation Systems 
+ 
  $4 ~/public/mtbf/... (Downlink, UPLINK, GLOBAL) 
+ 
  $5 ~/public/refund/REFUND Taxs Redemption (COMPLETE) 
+ 
  $5 ~/public/refund/... (Downlink, UPLINK, GLOBAL) 
+ 
  $6 ~/public/transport/TRANSPORT Contracted Transportations Agreement 
+ 
  $6 ~/public/transport/... (Downlink, UPLINK, GLOBAL) 
+ 
  $7 ~/public/shopping/SHOPPING Basket (COMPLETE) 
+ 
  $7 ~/public/shopping/... (Downlink, UPLINK, GLOBAL) 
  
 PROJECTs NAME: 

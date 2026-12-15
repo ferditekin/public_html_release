@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Thyristor";
+$Message = "Le thyristor est un dispositif de semi-conducteur à semi-conducteurs avec quatre couches d'alterner N et P-type matériel. Ils agissent en tant que commutateur, conduisant quand leur porte reçoit une impulsion courante, et continuent à conduire pour tant que ils sont polarisés en aval. <br/><br/> Quelques sources définissent les redresseurs commandés par silicium et les thyristors comme synonymes ; d'autres définissent des thyristors comme sous-ensemble de thyristors. Les thyristors Non-THYRISTOR incluent des dispositifs avec plus de quatre couches, telles que des triacs et DB-GTOs.";
+?>

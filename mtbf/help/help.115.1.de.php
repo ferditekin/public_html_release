@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Quarz-Kristall";
+$Message = "Quarz ist eins der allgemeinsten Mineralien in der kontinentalen Kruste der Masse. Er gehört dem sechseckigen Kristallsystem und besteht Silikon (SiO<sub>2</sub>) tetrahedra. Quarz hat eine Härte von 7 auf der Mohs Skala. Dichte ist 2.65 g/cm<sup>3</sup>. Die typische Form ist ein six-sided Prisma, das in den six-sided Pyramiden, obgleich diese häufig twinned, verzerrt, oder so massiv beendet, daß der nur Teil der Form von einem gewonnenen Probestück offensichtlich ist. Zusätzlich ist ein Bett eine allgemeine Form, besonders für Vielzahl wie amethyst, in dem die Kristalle von einer Matrix aufwachsen und folglich nur eine Endpunktpyramide anwesend ist. Ein Quarz geode besteht aus einem hohlen Felsen (normalerweise mit einer ungefähr kugelförmigen Form) mit einem Kern, der mit einem Bett der Kristalle gezeichnet wird.";
+?>

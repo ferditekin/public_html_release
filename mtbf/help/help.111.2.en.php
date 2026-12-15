@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Plug and Socket Connectors";
+$Message = "Plug and socket connectors are usually made up of a male plug and a female socket, although hermaphroditic connectors exist, such as the original IBM Token Ring LAN connector. Plugs generally have one or more pins or prongs that are inserted into openings in the mating socket. The connection between the mating metal parts must be sufficiently tight to make a good electrical connection and complete the circuit. When working with multi-pin connectors, it is helpful to have a pinout diagram to identify the wire or circuit node connected to each pin.";
+?>

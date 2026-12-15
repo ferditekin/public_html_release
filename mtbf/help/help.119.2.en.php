@@ -1,0 +1,8 @@
+﻿<?php
+$Title = "Optical Fiber";
+$Message = "An optical fiber is a glass or plastic fiber designed to guide light along its length by total internal reflection. Fiber optics is the branch of applied science and engineering concerned with such optical fibers. Optical fibers are widely used in fiber-optic communication, which permits digital data transmission over longer distances and at higher data rates than electronic communication. They are also used to form sensors, and in a variety of other applications.
+<br/><br/>
+The operating principle of optical fibers applies to a number of variants including multi-mode optical fibers, single-mode optical fibers, graded-index optical fibers, and step-index optical fibers. Because of the physics of the optical fiber, special methods of splicing fibers and of connecting them to other equipment are needed. A variety of methods are used to manufacture optical fibers, and the fibers are also built into different kinds of cables depending on how they will be used.
+<br/><br/>
+The light-guiding principle behind optical fibers was first demonstrated in Victorian times, but modern optical fibers were only developed beginning in the 1950's. Optical fibers became practical for use in communications in the late 1970's, and since then several technical advances have been made to extend the reach and speed capability of optical fibers, and lower the cost of fiber communications systems.";
+?>

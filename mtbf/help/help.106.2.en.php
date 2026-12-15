@@ -1,0 +1,6 @@
+﻿<?php
+$Title = "Electrolytic Capacitor";
+$Message = "An electrolytic capacitor is a type of capacitor typically with a larger capacitance per unit volume than other types, making them valuable in relatively high-current and low-frequency electrical circuits. This is especially the case in power-supply filters, where they store charge needed to moderate output voltage and current fluctuations, in rectifier output, and especially in the absence of rechargeable batteries that can provide similar low-frequency current capacity. They are also widely used as coupling capacitors in circuits where AC should be conducted but DC should not; the large value of the capacitance allows them to pass very low frequencies.
+<br/><br/>
+The electrolytic capacitor was invented in 1921 by Julius Edgar Lilienfeld. It was largely responsible for the development of mains-powered radio receivers, since it permitted the filtering of the 50-60 hertz power supplied to residences, after it was rectified to power the radio tubes. This was not practical without the small volume and low cost of electrolytic capacitors.";
+?>

@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Crimp-on Terminals";
+$Message = "Most types of crimp-on terminals (or lugs) are attached to wires to allow the wires to be easily connected to screw terminals and fast-on or quick-disconnect terminals. There are also crimp-on terminals for connecting two wires together either permanently or with disconnect capability. Crimp-on terminals are attached by inserting the stripped end of a stranded wire into the tubular portion of the terminal. The tubular portion of the terminal is then compressed tightly around the wire or crimped by squeezing it with a special crimping pliers.";
+?>

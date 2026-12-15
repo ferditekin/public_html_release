@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Transistor de jonction bipolaire";
+$Message = "Un transistor de jonction bipolaire (BJT) est un type de transistor. C'est un dispositif de trois-borne construit avec du matériel enduit de semi-conducteur et peut être employé dans des applications de amplification ou de changement. Les transistors bipolaires sont ainsi appelé parce que leur opération implique des électrons et des trous. <br/><br/> Bien qu'une petite partie du courant d'émetteur de base soit portée par les porteurs de majorité, le courant principal est porté par des porteurs de minorité dans la base, et ainsi BJTs sont classifiés en tant que dispositifs de « minorité-porteur ».";
+?>

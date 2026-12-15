@@ -1,0 +1,6 @@
+﻿<?php
+$Title = "Fluorescent Lamp";
+$Message = "Fluorescent lamps have an efficiency of about 40%, meaning that for the same amount of light generated, they use ¼ the power and produce 1/6 the heat of a regular incandescent. Fluorescents were limited to linear and a round 'circleline' lamp until the 1980s, when the compact fluorescent lamp (CFL) was invented. CFLs can have a built-in electrical ballast which fit into a standard screw base, or make use of a remote ballast. Compact and linear fluorescent lamps last far longer than incandescents, but do have some starting trouble in very cold weather when installed outside.
+<br/><br/>
+Fluorescents most often come in cool white (CW), with some home bulbs being a warm white (WW), which has a pinkish tint. In between there is an 'enhanced white' (EW), which is more neutral. There is also a very cold daylight white (DW). Compact fluorescent lamps are usually considered warm white, though many have a yellowish cast like an incandescent. 'Warm' and 'cool' are entirely relative terms and almost arbitrary so color temperature and the color rendering index (CRI) are used as absolute scales of color for fluorescents, and sometimes for other types of lighting.";
+?>

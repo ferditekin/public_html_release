@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Inducteur";
+$Message = "Un enroulement du fil qui produit d'un champ magnétique quand le courant est passé par lui. La force du champ magnétique est mesurée en Henry (h). Quand le courant est enlevé, car le champ magnétique se désagrège, il « induit » un bref courant dans la direction opposée de l'original. Ainsi la « induction » est provoquée par l'ouverture et la fermeture d'un circuit de C.C ou changer continu des directions dans un circuit à C.A. <br/><br/> : Les filtres à haute fréquence une bobine d'induction empêche l'écoulement des fréquences dans un circuit à C.A., qui est pourquoi des inducteurs sont utilisés comme protecteurs de montée subite, obstruant outre de tous les décalages à haute fréquence. Les butées toriques minuscules placées sur l'extrémité des câbles de signal et des enroulements de charge placés dans des réseaux téléphoniques sont des exemples.";
+?>

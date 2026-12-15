@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Motori";
+$Message = "I tipi di motori includono: <br/> &nbsp&nbsp&nbsp&nbsp* Motore elettrico, una macchina che converte l'elettricità in movimento meccanico. <br/> &nbsp&nbsp&nbsp&nbsp* Motore o motore termico termodinamico, una macchina che converte il calore in movimento meccanico. <br/> &nbsp&nbsp&nbsp&nbsp* Motori molecolari, gli agenti essenziali di movimento negli organismi viventi <br/> &nbsp&nbsp&nbsp&nbsp* Motore pneumatico, una macchina che converte l'energia di aria appiattita in movimento meccanico. <br/> &nbsp&nbsp&nbsp&nbsp* Motore idraulico una macchina che converte l'energia di flusso liquido pressurizzato in movimento meccanico. <br/> &nbsp&nbsp&nbsp&nbsp* Motori o nanomotors molecolari sintetici.";
+?>

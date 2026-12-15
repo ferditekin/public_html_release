@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Kondensator-Pest";
+$Message = "Die Kondensatorpest (alias schlechte Kondensatoren, schlechte Kappen oder aufgeblähte Kondensatoren) bezog den allgemeinen vorzeitigen Ausfall bestimmter Marken der elektrolytischen Kondensatoren mit ein, die in der verschiedenen Elektronikausrüstung und besonders in den Motherboard-, Videokarten und in den Spg.Versorgungsteilen von PC benutzt wurden. <br/><br/> Eine falsche Elektrolytformel innerhalb eines fehlerhaften Kondensators verursacht die Produktion des Wasserstoffgases und führt zu das Ausbauchen oder Deformation des Falles des Kondensators und etwaigen Venting des Elektrolyts. In den seltenen Fällen sind fehlerhafte Kondensatoren sogar Knall berichtet worden oder explodieren.";
+?>

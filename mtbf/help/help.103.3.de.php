@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Welle";
+$Message = "Eine Welle ist eine Störung, die durch Raum oder spacetime fortpflanzt und häufig bringt Energie. Während eine mechanische Welle in einem Mittel besteht (das auf Deformation zum Produzieren der elastischen wieder.herstellenkräfte fähig ist), bewegt von der elektromagnetischen Strahlung (und von der vermutlich Gravitationsstrahlung) kann durch Vakuum, das heißt, ohne ein Mittel reisen wellenartig. Wellen pflanzen fort und bringen Energie von einem Punkt auf andere, mit weniger oder keiner dauerhafter Versetzung der Partikel des Mittels (es gibt wenig oder keinen verbundenen Massentransport); stattdessen gibt es Pendelbewegungen um örtlich festgelegte Positionen. <br><br> Für viele Jahre haben Wissenschaftler versucht, das Problem Energieübertragung von einem Platz auf andere auszuarbeiten - besonders Ton- und Lichtenergie.";
+?>

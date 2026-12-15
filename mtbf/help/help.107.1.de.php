@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Drosselspule";
+$Message = "Eine Spule der Leitung, die ein magnetisches erzeugt, fangen auf, wann Strom durch ihn geführt wird. Die Stärke vom magnetischen fangen wird gemessen in Henrys (H) auf. Wenn der Strom entfernt wird, da die magnetischen sich auflöst, es „verursacht“ einen kurzen Strom in der entgegengesetzten Richtung der Vorlage auffangen. So „Induktion“ wird durch die öffnung und das Schließen eines DC Stromkreises oder das ununterbrochene Ändern von Richtungen in einem Wechselstrom Stromkreis verursacht. <br/><br/> : Hochfrequenzfilter Eine Induktion Spule behindert den Fluß der Hochfrequenzen in einem Wechselstrom Stromkreis, der ist, warum Drosselspulen als überspannungsableiter benutzt werden und erdrosselt weg von allen Hochfrequenzverschiebungen. Die kleinen Schaumgummiringe, die am Ende der Signalkabel und der Last Spulen gesetzt werden in Telefonnetze gesetzt werden, sind Beispiele.";
+?>

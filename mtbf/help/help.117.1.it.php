@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Filtri elettronici";
+$Message = "Filtri elettronici sono circuiti elettronici che effettuano le funzioni di elaborazione dei segnali, specificamente progettati per rimuovere i componenti indesiderabili del segnale e/o aumentare ha desiderato ones. I filtri elettronici o i filtri audio possono essere: <br/><br/> &nbsp; &nbsp; &nbsp; &nbsp; * passivo o attivo <br/> &nbsp; &nbsp; &nbsp; &nbsp; * analog o digitale <br/> &nbsp; &nbsp; &nbsp; &nbsp; * tempo discreto (provato) o continuo-tempo <br/> &nbsp; &nbsp; &nbsp; &nbsp; * lineare o non lineare <br/> &nbsp; &nbsp; &nbsp; &nbsp; * risposta infinita di impulso (tipo di IIR) o risposta limitata di impulso (tipo dell'ABETE) <br/><br/> I tipi più comuni di filtri elettronici sono filtri lineari, senza riguardo ad altre funzioni del loro disegno. Vedere l'articolo sui filtri lineari per i particolari sul loro disegno ed analisi.";
+?>

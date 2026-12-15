@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Electrical Interconnection Assembly";
+$Message = "This invention is directed to an electrical interconnection assembly, such as a bulkhead interconnect for an automobile or truck. For such preferred use, the assembly hereof is located in the bulkhead or fire wall to connect the electrical systems on the engine side with switches and/or indicators on the cabin side. The assembly comprises a housing having an array of electrical contacts therein, where said contacts are arranged for exposure to opposed openings in said housing to allow for the above mentioned electrical connection to be made. In its preferred embodiment, the contacts are elongated contact members having male tabs at each end thereof and disposed in parallel relationship with said housing. Further, means are provided for electrically engaging certain adjacent elongated contact members.";
+?>

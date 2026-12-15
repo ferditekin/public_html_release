@@ -1,0 +1,40 @@
+<?php
+$_LANG = [];
+$_LANG['Language'] = 'en';
+$_LANG['LanguageLong'] = 'Language';
+$_LANG['Copyright'] = 'Copyright';
+$_LANG['AllRightsReserved'] = 'All rights reserved.';
+$_LANG['SponsorLinks'] = 'Sponsor links';
+$_LANG['Back'] = 'Back';
+$_LANG['Forward'] = 'Forward';
+$_LANG['Up'] = 'Up';
+$_LANG['Bookmark'] = 'Bookmark';
+$_LANG['Pdf'] = 'Pdf';
+$_LANG['Rss'] = 'Rss';
+$_LANG['Print'] = 'Print';
+$_LANG['Xhtml'] = 'XHTML';
+$_LANG['RelatedPages'] = 'Related pages';
+$_LANG['RelatedPage'] = 'Go to Original Page';
+$_LANG['Canonical'] = 'index.php';
+$_LANG['PageNumber'] = 'Page';
+$_LANG['Barcode'] = 'Barcode';
+
+//$_LANG[0];
+$_LANG[0] = [];
+$_LANG[0]['primenumberfinding']  = 'Prime numbers finding...';
+$_LANG[0]['axvalue']  = 'ax start value : -n to n';
+$_LANG[0]['b0value']  = '..0 vertical range';
+$_LANG[0]['bnvalue']  = '..n vertical range';
+$_LANG[0]['calculateprimes']  = 'Calculate Primes';
+$_LANG[0]['Xrange']  = 'X horizontal range';
+$_LANG[0]['visual']  = 'show with detailed visual representation';
+$_LANG[0]['primes']  = 'PRIMEs';
+$_LANG[0]['p_mex']  = 'is a ODD (P_MEX) primes numbers.';
+$_LANG[0]['p_fex_mox_fox']  = 'is a not ODD (P_fex, P_MOX [only even 2 prime], P_fox) primes numbers.';
+$_LANG[0]['primecount'] = 'Total P_MEX primes count';
+$_LANG[0]['percentage'] = 'percentage, executed in';
+$_LANG[0]['executed'] = 'toplam işlem süresi';
+$_LANG[0]['seconds'] = 'seconds';
+$_LANG[0]['primevicc'] = 'Prime Vector Image Class Colored';
+$_LANG[0]['primevicbw'] = 'Prime Vector Image Class Black/White';
+?>

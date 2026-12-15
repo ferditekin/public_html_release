@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Diode";
+$Message = "In der Elektronik ist eine Diode ein Bestandteil, der die Bewegungsrichtung der Aufladung Fördermaschinen einschränkt. Im Wesentlichen läßt sie einen elektrischen Strom in eine Richtung fließen, aber blockiert ihn in der entgegengesetzten Richtung. So kann die Diode für eine elektronische Version eines Rückschlagventils gehalten werden. Stromkreise, die gegenwärtigen Fluß in nur eine Richtung erfordern, schließen gewöhnlich eine oder mehrer Dioden im Schaltungsentwurf mit ein. <br/> <br/> Frühe Dioden eingeschlossen \ „Whisker der Katze \“ Kristalle und Vakuumschlauchvorrichtungen (genannt thermionische Ventile auf britisches Englisch). Heute werden die allgemeinsten Dioden von den Halbleitermaterialien wie Silikon oder Germanium gebildet.";
+?>

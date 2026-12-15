@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Raccordement électrique";
+$Message = "Un raccordement électrique entre les points discrets permet l'écoulement des électrons, (courant). Une paire de raccordements est nécessaire pour un circuit. <br/><br/> Entre les points avec une différence de basse tension entre eux, l'écoulement de courant continu peut être commandé par un commutateur. Cependant, si les points ne sont pas reliés, et la différence de tension entre ces points est assez haut, l'ionisation électrique de l'atmosphère se produira, et l'écoulement courant tendra à se produire le long du chemin de moindre résistance.";
+?>

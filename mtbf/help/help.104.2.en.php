@@ -1,0 +1,8 @@
+﻿<?php
+$Title = "Helium";
+$Message = "Helium is a colorless, odorless, tasteless chemical element. It is the most unreactive of the noble gases and therefore the least chemically-active chemical element on the periodic table. Its boiling and melting points are the lowest among the elements; except in extreme conditions, it exists only as a gas. At temperatures near absolute zero, it is a superfluid, a nearly frictionless phase of matter with unusual properties.
+<br/><br/>
+After hydrogen, helium is the second lightest element and the second most abundant element in the universe, created during big bang nucleosynthesis and to a lesser extent from nuclear fusion of hydrogen in stars. On Earth, helium is primarily a product of the radioactive decay of much heavier elements, which emit helium nuclei called alpha particles; it is found in significant amounts only in natural gas, from which it is extracted at low temperatures by fractional distillation.
+<br/><br/>
+First detected in 1868 by French astronomer Pierre Janssen as an unknown yellow spectral line signature in the light of a solar eclipse, helium was separately identified as a new element later that year by English astronomer Norman Lockyer. Its presence in natural gas in large, useable amounts was identified in 1905. Helium is used in cryogenics, as a deep-sea breathing gas, for inflating balloons and airships, and as a protective gas for many industrial purposes, such as arc welding. Inhaling a small amount of the gas temporarily changes the frequency of a person's voice; however, caution must be exercised as helium is an asphyxiant.";
+?>

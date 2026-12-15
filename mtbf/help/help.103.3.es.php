@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Onda";
+$Message = "Una onda es un disturbio que propaga a través de espacio o de spacetime, transfiriendo a menudo energía. Mientras que una onda mecánica existe en un medio (que en la deformación sea capaz de producir las fuerzas de restauración elásticos), agita de la radiación electromágnetica (y de la radiación probablemente gravitacional) puede viajar con vacío, es decir, sin un medio. Las ondas viajan y transfieren energía a partir de un punto a otro, con poco o nada de dislocación permanente de las partículas del medio (hay poco o nada de transporte total asociado); en lugar hay oscilaciones alrededor de posiciones fijas. <br><br> Por muchos años, los científicos han estado intentando resolver el problema de la transferencia de energía a partir de un lugar a otro - energía especialmente del sonido y de la luz.";
+?>

@@ -1,0 +1,8 @@
+﻿<?php
+$Title = "Incandescent Lamp";
+$Message = "The incandescent light bulb was the first type of modern electric light, introduced in the early 19th Century and still basically inefficient at converting electricity to light. About 90% of the electricity input is wasted as heat. This excess heat is then dumped into the air which, in warm climates, must then be cooled by ventilation or air conditioning, resulting in more energy wastage.
+<br/><br/>
+Halogen lamps were introduced as an improvement to incandescents. Visible light output of these lamps is about 15% of the energy input, instead of 10%, allowing them to produce a total of about 50% more light using the same amount of electrical power. The bulb capsule is under high pressure instead of a vacuum or low-pressure noble gas. Good halogen bulbs produce a 'cool white' color temperature approaching the appearance of sunlight at noon, while regular incandescents produce warm light with a warm yellow tint.
+<br/><br/>
+These lamps are much smaller that incandescent and burn with a hotter filament temperature, which results in a very hot surface. For this reason, a fused-quartz 'capsule' is used to enclose the filament, which is sealed behind an additional layer of glass. This is a safety precaution, because halogen 'bulbs' can explode if broken while operating or by coming into contact with water or oily residue from fingerprints. The risk of burns or fire is also greater than other bulbs, leading to their prohibition in some places.";
+?>

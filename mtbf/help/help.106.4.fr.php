@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Peste de condensateur";
+$Message = "La peste de condensateur (également connue sous le nom de mauvais condensateurs, mauvais chapeaux ou condensateurs gonflés) a comporté l'échec prématuré commun de certaines marques des condensateurs électrolytiques utilisés dans le divers équipement de l'électronique, et en particulier dans les cartes vidéo de carte mère et, et les alimentations d'énergie en PC. <br/><br/> Une formule incorrecte d'électrolyte dans un condensateur défectueux cause la production du gaz d'hydrogène, menant à l'enflement ou à la déformation du cas du condensateur, et la mise à l'air libre certaine de l'électrolyte. Dans des cas rares des condensateurs défectueux ont été même rapportés au bruit ou éclatent.";
+?>

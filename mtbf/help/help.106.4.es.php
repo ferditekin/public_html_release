@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Plaga del condensador";
+$Message = "La plaga del condensador (también conocida como los malos condensadores, los malos casquillos o condensadores hinchados) implicó la falta prematura común de ciertas marcas de fábrica de los condensadores electrolíticos usados en el vario equipo de la electrónica, y particularmente en las tarjetas del placa base, video, y las fuentes de alimentación de ordenadores personales. <br/><br/> Un fórmula incorrecto del electrólito dentro de un condensador culpable causa la producción del gas de hidrógeno, conduciendo a bombearse o a la deformación del caso del condensador, y la expresión eventual del electrólito. En casos raros los condensadores culpables incluso se han divulgado al estallido o estallan.";
+?>

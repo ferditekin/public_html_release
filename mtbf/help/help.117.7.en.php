@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "SAW Filters";
+$Message = "SAW (surface acoustic wave) filters are electromechanical devices commonly used in radio frequency applications. Electrical signals are converted to a mechanical wave in a piezoelectric crystal; this wave is delayed as it propagates across the crystal, before being converted back to an electrical signal by further electrodes. The delayed outputs are recombined to produce a direct analog implementation of a finite impulse response filter. This hybrid filtering technique is also found in an analog sampled filter. SAW filters are limited to frequencies up to 3GHz.";
+?>

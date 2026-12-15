@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Digital Filters";
+$Message = "Digital signal processing allows the inexpensive construction of a wide variety of filters. The signal is sampled and an analog to digital converter turns the signal into a stream of numbers. A computer program running on a CPU or a specialized DSP, less often a hardware implementation of the algorithm, calculates an output number stream. This output is converted to a signal by passing it through a digital to analog converter. There are problems with noise introduced by the conversions, but these can be controlled and limited for many useful filters. Due to the sampling involved, the input signal must be of limited frequency content or aliasing will occur. See also: Digital filter.";
+?>

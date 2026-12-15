@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Transistore di giunzione bipolare";
+$Message = "Un transistore di giunzione bipolare (BJT) è un tipo di transistore. È un dispositivo del tre-terminale costruito con materiale verniciato del semiconduttore e può essere usato nelle applicazioni d'amplificazione o di commutazione. I transistori bipolari sono in modo da chiamato perché il loro funzionamento coinvolge sia gli elettroni che i fori. <br/><br/> Anche se una piccola parte della corrente dell'emettitore di base è trasportata dagli elementi portanti di maggioranza, la corrente principale è trasportata dagli elementi portanti di minoranza nella base ed in modo da BJTs è classificato come dispositivi “dell'minoranza-elemento portante„.";
+?>

@@ -1,0 +1,6 @@
+﻿<?php
+$Title = "Demand Meters";
+$Message = "In its simplest form, a demand meter has a gauge whose pointer moves a marker. When the gauge falls back, friction keeps the marker in place. When a demand meter is read, its marker is reset, usually with a magnet from outside the sealed meter enclosure. Computerized demand meters usually find the fifteen-minute interval in the month with maximum demand. Often they also record a month worth of fifteen-minute averages. Some demand meters measure the temperature of a conductor, or simulate the heating of the conductor, in order to track 'running' demand. Running demand meters usually log the times when a maximum demand is exceeded, or they log the times when the meter enters a different tariff rate (see below).
+<br/><br/>
+Electricity cannot be stored, so Electricity retailers need to arrange the necessary generators to meet the maximum demand. New generators are long-term capital investments, so demand also directly affects the retailers' and power-providers' accounting, and need for long-term debt. In particular, when interest rates are high, generating companies are reluctant to install new capacity, and want customers to reduce demand, so the retailers use meters to detect and surcharge high demand. Demand meters measure volt-amperes, which combine both reactive (reflected) and actual (consumed) AC power.";
+?>

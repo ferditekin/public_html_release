@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "DE-9 Connector";
+$Message = "The DE-9 (9 pin D-shell connector) is a type of D-subminiature electrical connector most commonly used for the RS 232 serial port on the IBM AT and compatible computers. DB-9 is a common misnomer for the DE-9. (A true DB-9 connector would have 9 pins in a connector the shape and size of a DB-25, the other 16 pins would just be missing.) The DE-9 connector is used in many different applications, for computers, telecommunications, and test and measurement instruments. A few examples are older monitors (MGA, CGA, EGA), the Commodore 64, MSX, Apple II, Amiga and Arati joysticks and mouses, and game consoles such as Atari, Sega and Amiga.";
+?>

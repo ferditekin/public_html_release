@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Motoren";
+$Message = "Arten der Motoren schließen ein: <br/> &nbsp&nbsp&nbsp&nbsp* Elektromotor, eine Maschine, die Elektrizität in eine mechanische Bewegung umwandelt. <br/> &nbsp&nbsp&nbsp&nbsp* thermodynamischer Motor oder Hitzemaschine, eine Maschine, die Hitze in mechanische Bewegung umwandelt. <br/> &nbsp&nbsp&nbsp&nbsp* molekulare Motoren, die wesentlichen Mittel der Bewegung in lebenden organismen <br/> &nbsp&nbsp&nbsp&nbsp* pneumatischer Motor, eine Maschine, die die Energie der komprimierten Luft in mechanische Bewegung umwandelt. <br/> &nbsp&nbsp&nbsp&nbsp* hydraulischer Motor eine Maschine, die die Energie des unter Druck gesetzten flüssigen Flusses in mechanische Bewegung umwandelt. <br/> &nbsp&nbsp&nbsp&nbsp* synthetische molekulare Motoren oder nanomotors.";
+?>

@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Peste del condensatore";
+$Message = "La peste del condensatore (anche conosciuta come i condensatori difettosi, le protezioni difettose o i condensatori Bloated) ha coinvolto il guasto prematuro comune di determinate marche dei condensatori elettrolitici utilizzati in varia apparecchiatura di elettronica e specialmente video, del cartolina base nelle schede e nei gruppi di alimentazione dei personal computer. <br/><br/> Una formula errata dell'elettrolito all'interno di un condensatore difettoso causa la produzione dell'idrogeno, conducendo al gonfiamento o alla deformazione del caso del condensatore ed il venting finale dell'elettrolito. Nei casi rari i condensatori difettosi persino sono stati segnalati allo schiocco o esplodono.";
+?>

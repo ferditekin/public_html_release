@@ -1,0 +1,6 @@
+{
+    "require": {
+        "tecnickcom/tc-lib-pdf": "^8.85",
+        "tecnickcom/tcpdf": "^7.0"
+    }
+}

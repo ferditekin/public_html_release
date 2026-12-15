@@ -1,0 +1,6 @@
+﻿<?php
+$Title = "LED Lamp";
+$Message = "University researchers have made recent advances in the production of white Light Emitting Diodes LEDs which lead to the introduction of Solid State Lighting (SSL) fixtures made for general illumination. Before this time, colored LEDs were used as indicator lights for electronic devices. These lamps are still more expensive than other lamps, but they last an extremely long time, up to 100,000 hours (compared to around 10,000 for fluorescent and 1,000 for incandescent). It appears that for now these will be most useful and cost-effective in smaller applications, starting with nightlights and flashlights. Colored LEDs can also be used for accent lighting, and even in fake ice cubes for drinks at parties. They are also being increasingly used as Christmas lights. White LEDs are about the same efficiency as other fluorescents, while red ones can be up to 90% efficient.
+<br/><br/>
+LED technology is useful for lighting designers because of its low power consumption, low heat generation, instantaneous on/off control, continuity of color throughout the life of the diode and relatively low cost of manufacture. In the last few years, software has been developed to merge lighting and video by enabling lighting designers to stream video content to their LED fixtures, creating low resolution video walls.";
+?>

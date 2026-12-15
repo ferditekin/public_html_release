@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Bipolarer Sperrschicht-Transistor";
+$Message = "Ein bipolarer Sperrschicht-Transistor (BJT) ist eine Art Transistor. Es ist eine Dreianschluß Vorrichtung, die aus lackiertem Halbleitermaterial konstruiert wird und kann in verstärkenoder zugeschalteten Anwendungen verwendet werden. Zweipolige Transistoren sind also genannt, weil ihr Betrieb Elektronen und Bohrungen miteinbezieht. <br/><br/> Obgleich ein kleines Teil des Grundsenderstromes durch die Majoritätsladungsträger getragen wird, wird der Hauptstrom durch Minoritätfördermaschinen in der Unterseite getragen und also werden BJTs als „Minoritätfördermaschine“ Vorrichtungen eingestuft.";
+?>

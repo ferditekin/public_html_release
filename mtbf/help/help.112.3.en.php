@@ -1,0 +1,9 @@
+﻿<?php
+$Title = "Surface Mount Technology";
+$Message = "Surface mount technology (SMT) is a method for constructing electronic circuits in which the components are mounted directly onto the surface of printed circuit boards (PCBs). Electronic devices so made are called surface-mount devices or SMDs. In the industry it has largely replaced the previous construction method of fitting components with wire leads into holes in the circuit board (also called through-hole technology).
+<br/><br/>
+An SMT component is usually smaller than its leaded counterpart because it has no leads or smaller leads. It may have short pins or leads of various styles, flat contacts, a matrix of balls (BGAs), or terminations on the body of the component (passives).
+<br/><br/>
+Surface-mount technology was developed in the 1960s and became widely used in the late 1980s. Much of the pioneering work in this technology was done at IBM. Components were mechanically redesigned to have small metal tabs or end caps that could be directly soldered to the surface of the PCB. Components became much smaller and component placement on both sides of the board became far more common with surface-mounting than through-hole mounting, allowing much higher circuit densities. Often, only the solder joints hold the parts to the board, although parts on the bottom or 'second' side of the board are temporarily secured with a dot of adhesive as well. Surface-mounted devices (SMDs) are usually made physically small and lightweight for this reason. Surface mounting lends itself well to a high degree of automation, reducing labor cost and greatly increasing production rates. SMDs can be one-quarter to one-tenth the size and weight, and one-half to one-quarter the cost of through-hole parts.
+";
+?>

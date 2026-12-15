@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "8P8C Connector";
+$Message = "8P8C is short for 'eight positions, eight conductors', and so an 8P8C modular connector (plug or jack) is a modular connector with eight positions, all containing conductors. The 8P8C modular plugs and jacks look very similar to the plugs and jacks used for FCC's registered jack RJ45 variants, although the true and extremely uncommon RJ45 is not really compatible with 8P8C modular connectors. It neither uses all eight conductors (but only two of them for wires plus two for shorting a programming resistor) nor does it fit into 8P8C because the true RJ45 is 'keyed'. The connector is probably most famous for its use in Ethernet and widely used on CAT5 cables.";
+?>

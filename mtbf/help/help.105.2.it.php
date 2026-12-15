@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Resistore ideale";
+$Message = "L'unità di SI di resistenza elettrica è l'Ohm (&#8486;). Un componente ha una resistenza di 1 &#8486; se una tensione di 1 volt attraverso il componente provoca una corrente di 1 ampère, o dell'ampère, che è equivalente ad un flusso di un coulomb della carica elettrica (circa 6.241506 elettroni del × 10<sup>18</sup>) al secondo. Il kiloohm di multipli (1 k&#8486; = 1000 &#8486;) e megaohm (1 M&#8486; = 10<sup>6</sup> &#8486;) essere inoltre comunemente usato. <br/><br/> In un resistore ideale, nel remains di resistenza costante senza riguardo alla tensione applicata o nella corrente tramite il dispositivo o nel tasso di cambiamento della corrente. Considerando che i resistori reali non possono raggiungere questo obiettivo, sono destinati per presentare la variazione piccola nella resistenza elettrica una volta sottoposti a questi cambiamenti, o alla temperatura cambiante e ad altri fattori ambientali.";
+?>

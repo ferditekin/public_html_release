@@ -1,0 +1,6 @@
+﻿<?php
+$Title = "Single Pole Types Filters";
+$Message = "The simplest electronic implementations of linear filters are based on combinations of resistors, inductors and capacitors. These filters exist in so-called RC, RL, LC and RLC varieties. All these types are collectively known as passive filters, because they do not depend upon an external power supply. Inductors block high-frequency signals and conduct low-frequency signals, while capacitors do the reverse. A filter in which the signal passes through an inductor, or in which a capacitor provides a path to earth, therefore presents less attenuation to low-frequency signals than high-frequency signals and is a low-pass filter. If the signal passes through a capacitor, or has a path to ground through an inductor, then the filter presents less attenuation to high-frequency signals than low-frequency signals and is a high-pass filter. Resistors on their own have no frequency-selective properties, but are added to inductors and capacitors to determine the time-constants of the circuit, and therefore the frequencies to which it responds.
+<br/><br/>
+At very high frequencies (above about 100 megahertz), sometimes the inductors consist of single loops or strips of sheet metal, and the capacitors consist of adjacent strips of metal. These are called stubs.";
+?>

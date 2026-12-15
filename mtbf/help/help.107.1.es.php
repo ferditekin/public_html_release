@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Inductor";
+$Message = "Una bobina del alambre que genera un campo magnético cuando la corriente se pasa a través de ella. La fuerza del campo magnético se mide en los Henrios (h). Cuando se quita la corriente, pues el campo magnético se desintegra, “induce” una breve corriente en la dirección opuesta de la original. Así la “inducción” es causada por la abertura y el cierre de un circuito de la C.C. o cambiar continuo de direcciones en un circuito de la CA. <br/><br/> : Filtros de alta frecuencia Una bobina de inducción impide el flujo de los de alta frecuencia en un circuito de la CA, que es porqué los inductores se utilizan como protectores de oleada, estrangulando de cualquier cambio de alta frecuencia. Los anillos de espuma minúsculos colocados en el extremo de los cables de la señal y de las bobinas de la carga colocadas en redes de teléfono son ejemplos.";
+?>

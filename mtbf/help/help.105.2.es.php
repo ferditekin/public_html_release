@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Resistor ideal";
+$Message = "La unidad del SI de la resistencia eléctrica es el ohmio (&#8486;). Un componente tiene una resistencia de 1 &#8486; si un voltaje de 1 voltio a través del componente da lugar a una corriente de 1 amperio, o del amperio, que es equivalente a un flujo de un culombio de carga eléctrica (aproximadamente 6.241506 electrones del × 10<sup>18</sup>) por segundo. El kilohmio de los múltiplos (1 k&#8486; = 1000 &#8486;) y megaohmio (1 M&#8486; = 10<sup>6</sup> &#8486;) ser también de uso general. <br/><br/> En un resistor ideal, el restos de la resistencia constante sin importar el voltaje aplicado o la corriente a través del dispositivo o el índice del cambio de la corriente. Mientras que los resistores verdaderos no pueden lograr esta meta, se diseñan para presentar la pequeña variación en resistencia eléctrica cuando están sujetados a estos cambios, o a la temperatura que cambia y a otros factores ambientales.";
+?>

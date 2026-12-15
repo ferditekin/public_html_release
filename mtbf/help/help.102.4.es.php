@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Diodo";
+$Message = "En electrónica, un diodo es un componente que restringe la dirección del movimiento de los portadores de la carga. Esencialmente, permite que una corriente eléctrica fluya en una dirección, pero la bloquea en la dirección opuesta. Así, el diodo se puede pensar en como versión electrónica de una válvula de cheque. Los circuitos que requieren flujo actual en solamente una dirección incluirán típicamente unos o más diodos en el diseño de circuito. <br/> <br/> Diodos tempranos incluidos “barba del gato” cristales y dispositivos del tubo de vacío (llamados válvulas termoiónicas en inglés británico). Los diodos mas comunes se hacen hoy de los materiales del semiconductor tales como silicio o germanio.";
+?>

@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Filtres électroniques";
+$Message = "Les filtres électroniques sont des circuits électroniques qui exécutent des fonctions de traitement des signaux, spécifiquement prévus pour enlever les composants non désirés de signal et/ou augmenter a voulu ceux. Les filtres électroniques ou les filtres audio peuvent être : <br/><br/> &nbsp; &nbsp; &nbsp; &nbsp; * passif ou active<br/> &nbsp; &nbsp; &nbsp; &nbsp; * analogue ou digital<br/> &nbsp; &nbsp; &nbsp; &nbsp; * temps discret (prélevé) ou continuous-time<br/> &nbsp; &nbsp; &nbsp; &nbsp; * linéaire ou non-linear<br/> &nbsp; &nbsp; &nbsp; &nbsp; * réponse infinie d'impulsion (type d'IIR) ou réponse finie d'impulsion (type de SAPIN) <br/><br/> Les types les plus communs de filtres électroniques sont les filtres linéaires, indépendamment d'autres aspects de leur conception. Voir l'article sur les filtres linéaires pour des détails sur leur conception et analyse.";
+?>

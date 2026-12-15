@@ -1,0 +1,4 @@
+[11-Jul-2014 04:39:02 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/transport/include/libsql.php on line 210
+[06-Aug-2014 06:25:31 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/transport/include/libsql.php on line 210
+[11-Aug-2014 02:58:27 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/transport/include/libsql.php on line 210
+[08-Oct-2014 19:55:19 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (2) in /home1/polimore/public_html/transport/include/libsql.php on line 210

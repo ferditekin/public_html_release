@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Electronic Filters";
+$Message = "Los filtros electrónicos son los circuitos electrónicos que realizan funciones de proceso de señal, previstos específicamente para quitar componentes indeseados de la señal y/o realzar deseó unos. Los filtros electrónicos o los filtros audio pueden ser: <br/><br/> &nbsp; &nbsp; &nbsp; &nbsp; * pasivo o activo <br/> &nbsp; &nbsp; &nbsp; &nbsp; * análogo o digital <br/> &nbsp; &nbsp; &nbsp; &nbsp; * tiempo discreto (muestreado) o continuo-tiempo <br/> &nbsp; &nbsp; &nbsp; &nbsp; * linear o no linear <br/> &nbsp; &nbsp; &nbsp; &nbsp; * respuesta infinita del impulso (tipo de IIR) o respuesta finita del impulso (tipo del ABETO) <br/><br/> Los tipos mas comunes de filtros electrónicos son filtros lineares, sin importar otros aspectos de su diseño. Ver el artículo sobre los filtros lineares para los detalles en tu diseño y análisis.";
+?>

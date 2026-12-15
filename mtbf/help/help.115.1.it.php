@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Cristallo del quarzo";
+$Message = "Il quarzo è uno dei minerali più comuni nella crosta continentale della terra. Appartiene al sistema di cristallo esagonale e si compone del tetrahedra del silicone (SiO<sub>2</sub>). Il quarzo ha una durezza di 7 sulla scala di Mohs. La densità è 2.65 g/cm<sup>3</sup>. La figura tipica è un prisma a sei facce che si conclude in piramidi a sei facce, anche se questi sono gemellare spesso, storto, o così voluminoso che soltanto la parte della figura è confermata da un esemplare estratto. Una base è ulteriormente una forma comune, specialmente per le varietà quale amethyst, in cui i cristalli si sviluppano in su da una tabella e soltanto una piramide di termine è così presente. Un geode del quarzo consiste di una roccia vuota (solitamente con una figura approssimativamente sferica) con un nucleo allineato con una base dei cristalli.";
+?>

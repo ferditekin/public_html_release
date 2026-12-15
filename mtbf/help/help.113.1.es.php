@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Conexión eléctrica";
+$Message = "Una conexión eléctrica entre los puntos discretos permite el flujo de electrones, (corriente). Un par de conexiones es necesario para un circuito. <br/><br/> Entre los puntos con una diferencia de la baja tensión entre ellos, el flujo de la corriente directa se puede controlar por un interruptor. Sin embargo, si los puntos no están conectados, y la diferencia del voltaje entre esos puntos es arriba bastante, la ionización eléctrica de la atmósfera ocurrirá, y el flujo actual tenderá para ocurrir a lo largo de la trayectoria de menos resistencia.";
+?>

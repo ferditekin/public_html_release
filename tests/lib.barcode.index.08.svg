@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://w3.org" version="1.1" viewBox="0 0 5 5" width="150" height="150" shape-rendering="crispEdges">  <style> .qr-pixel { fill: #000000; } </style>  <rect width="5" height="5" fill="#ffffff"/>  <path class="qr-pixel" d="M0 0h1v1H0z M1 0h1v1H1z M4 0h1v1H4z M0 1h1v1H0z M2 2h1v1H2z M0 4h1v1H0z"/></svg>

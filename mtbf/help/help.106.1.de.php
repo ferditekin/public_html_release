@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Kondensator";
+$Message = "Ein Kondensator ist eine elektrische Vorrichtung, die Energie im elektrischen speichern kann auffangen zwischen einem Paar räumlich knapp bemessenen Leitern (genannt „Platten“). Wenn Spannung auf den Kondensator zugetroffen wird, elektrische Aufladungen der gleichen Größe, aber gegenüber von Polarität, Aufbau auf jeder Platte. <br/><br/> Kondensatoren werden in den elektrischen Stromkreisen als Energy-storagevorrichtungen benutzt. Sie können auch benutzt werden, um zwischen Hochfrequenz- und Niederfrequenzsignalen und diesem zu unterscheiden bildet sie nützlich in den elektronischen Filtern. <br/><br/> Kondensatoren gekennzeichnet gelegentlich als Kondensatore. Dieses gilt jetzt als eine antiquated Bezeichnung.";
+?>

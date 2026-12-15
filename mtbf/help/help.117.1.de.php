@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Elektronische Filter";
+$Message = "Elektronische Filter sind die elektronischen Stromkreise, die Signalaufbereitungfunktionen durchführen, unerwünschte Signalbestandteile entfernen spezifisch gesollt und/oder wünschte zu erhöhen eine. Elektronische Filter oder Audiofilter können sein: <br/><br/> &nbsp; &nbsp; &nbsp; &nbsp; * passives oder aktives <br/> &nbsp; &nbsp; &nbsp; &nbsp; * analoges oder digitales <br/> &nbsp; &nbsp; &nbsp; &nbsp; * Einzelzeit (probiert) oder Ununterbrochenzeit <br/> &nbsp; &nbsp; &nbsp; &nbsp; * lineares oder nicht lineares <br/> &nbsp; &nbsp; &nbsp; &nbsp; * endlose Antriebantwort (IIR Art) oder begrenzte Antriebantwort (TANNE Art) <br/><br/> Die allgemeinsten Arten der elektronischen Filter sind lineare Filter, unabhängig davon andere Aspekte ihres Designs. Den Artikel auf linearen Filtern für Details über ihr Design und Analyse sehen.";
+?>

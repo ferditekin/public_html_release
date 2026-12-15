@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Induttore";
+$Message = "Una bobina di legare che genera un campo magnetico quando la corrente è passata attraverso esso. La resistenza del campo magnetico è misurata nei henrys (H). Quando la corrente è rimossa, poichè il campo magnetico si disintegra, “induce„ una breve corrente nel senso opposto dell'originale. Così “l'induzione„ è causata dall'apertura e dalla chiusura di un circuito di CC o dal cambiare continuo dei sensi in un circuito di CA. <br/><br/> : Filtri ad alta frequenza Una bobina di induzione impedisce il flusso delle frequenze in un circuito di CA, che è perchè gli induttori sono utilizzati come protezioni di impulso, soffocantesi fuori di tutti gli spostamenti ad alta frequenza. Le guarnizioni di gomma piuma molto piccole disposte sull'estremità dei cavi del segnale e delle bobine del carico disposte nelle reti telefoniche sono esempi.";
+?>

@@ -1,0 +1,975 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="-//W3C//DTD XHTML 1.1//EN" lang="tr" dir="ltr" xml:lang="tr" xsi:schemaLocation="http://www.w3.org/1999/xhtml http://www.w3.org/MarkUp/SCHEMA/xhtml11.xsd">
+<head>
+  <meta content="text/html; charset=UTF-8" http-equiv="content-type"/>
+  <meta http-equiv="Content-Type" content="application/xhtml+xml; charset=UTF-8"/>
+  <meta name="keywords" content="İş, Merkezden, tasarım, parça, stoklama, Sistemi, guest,, Denetimi, Kontrolü, Analizi, İşlemleri, MTBF, "/>
+  <meta name="description" content="Ürünler MTBF Hesaplama Sistemi MTBF Calculator • Kalite kontrol ve tasarım yetersizlikleri • Bakım planlama ve parça değiştirme stratejileri • Yedek parça stokl"/>
+  <meta name="copyright" content="© 2026 Polimore"/>
+  <meta name="pragma" content="no-cache"/>
+  <meta http-equiv="cache-control" content="no-cache"/>
+  <meta http-equiv="expires" content="Wed, 09 Sep 2026 14:09:03 GMT"/>
+  <meta name="date" content="2026-09-09T14:09:03+0100"/>
+  <link href="http://website.local/~ferditekin/img/template/design1/favicon.ico" rel="shortcut icon"/>
+  <!-- CSS artık doğrudan aşağıda gömülüdür -->
+  <style type="text/css">
+    /* ============================================
+       polimore.css – Modernize edilmiş sürüm
+       Tüm sınıflar korunmuştur, sadece görünüm
+       iyileştirilmiştir.
+       ============================================ */
+
+    /* ---------- GENEL AYARLAR ---------- */
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: "Segoe UI", Arial, Geneva, Helvetica, Verdana, sans-serif;
+        background: #fafafa;
+        color: #222;
+        line-height: 1.5;
+    }
+
+    /* ---------- FIELDSET & LEGEND ---------- */
+    fieldset {
+        border: 1px solid #d0d0d0;
+        border-radius: 10px;
+        background: #ffffff;
+        padding: 1.2em;
+        margin: 0.5em 0;
+        transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    fieldset:hover,
+    fieldset:focus {
+        border-color: #b0b0b0;
+        background: #f8f8f8;
+    }
+
+    legend {
+        border: 1px solid #d0d0d0;
+        border-radius: 6px;
+        padding: 2px 12px;
+        font: 14px "Segoe UI", Verdana, sans-serif;
+        font-weight: 600;
+        color: #2c3e50;
+        background: #ffffff;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    }
+
+    /* ---------- BAĞLANTILAR ---------- */
+    a {
+        color: #1a73e8;
+        text-decoration: none;
+        transition: color 0.2s ease, text-decoration 0.2s ease;
+    }
+
+    a:hover {
+        color: #e64a19;
+        text-decoration: underline;
+    }
+
+    /* ---------- YAZDIRMA ---------- */
+    @media print {
+        html, body {
+            display: none;
+        }
+    }
+
+    /* ---------- TABLO KENARLIKLARI (resim tabanlı) ---------- */
+    .table_a_rvt,
+    .table_a_rvb,
+    .table_a_rhl,
+    .table_a_rhr,
+    .table_a_rlt,
+    .table_a_rrt,
+    .table_a_rlb,
+    .table_a_rrb,
+    .table_b_rvt,
+    .table_b_rvb,
+    .table_b_rhl,
+    .table_b_rhr,
+    .table_b_rlt,
+    .table_b_rrt,
+    .table_b_rlb,
+    .table_b_rrb {
+        /* text-shadow kaldırıldı, resimler aynen çalışır */
+    }
+
+    .table_a_rvt, .table_a_rvb, .table_b_rvt, .table_b_rvb {
+        height: 4px;
+        background-repeat: repeat-x;
+    }
+    .table_a_rhl, .table_a_rhr, .table_b_rhl, .table_b_rhr {
+        width: 4px;
+        background-repeat: repeat-y;
+    }
+    .table_a_rlt, .table_a_rrt, .table_a_rlb, .table_a_rrb,
+    .table_b_rlt, .table_b_rrt, .table_b_rlb, .table_b_rrb {
+        height: 4px;
+        background-repeat: no-repeat;
+    }
+
+    .table_a_rt {
+        background-image: url("hv.gif");
+        background-repeat: repeat-x;
+        height: 68px;
+    }
+    .table_a_rthv {
+        background-image: url("hv.gif");
+        background-repeat: repeat-x;
+        height: 68px;
+        width: 953px;
+    }
+    .table_a_rthv2 {
+        /* background-image: url("hv.2.gif"); */
+        background-repeat: repeat-x;
+        height: 0px;
+        width: 953px;
+    }
+    .table_a_rthl {
+        background-image: url("hl.gif");
+        background-repeat: no-repeat;
+        height: 60px;
+    }
+    .table_a_rthl2 {
+        /* background-image: url("hl.2.gif"); */
+        background-repeat: no-repeat;
+        height: 0px;
+    }
+    .table_a_rthvb {
+        background-image: url("hvb.gif");
+        background-repeat: repeat-x;
+        height: 18px;
+    }
+    .table_a_rthvb2 {
+        background-image: url("hvb.2.gif");
+        background-repeat: repeat-x;
+        height: 18px;
+    }
+    .table_a_rthvr {
+        background-image: url("hvr.gif");
+        background-repeat: repeat-x;
+    }
+    .table_a_rt1 {
+        background-color: rgb(150, 150, 255);
+    }
+
+    /* ---------- METİN SINIFLARI ---------- */
+    .table_b_ttext1,
+    .table_b_ttext1j,
+    .table_b_ttext1b,
+    .table_a_ttext1,
+    .table_a_ttext1b {
+        font-family: "Segoe UI", Arial, Geneva, Helvetica, Verdana, sans-serif;
+        font-size: 11px;
+        color: #222;
+        text-align: left;
+    }
+    .table_b_ttext1j {
+        text-align: justify;
+    }
+    .table_b_ttext1b,
+    .table_a_ttext1b {
+        font-weight: bold;
+    }
+    .table_b_ttext2b {
+        font-family: "Segoe UI", Arial, Geneva, Helvetica, Verdana, sans-serif;
+        font-size: 12px;
+        font-weight: bold;
+        text-align: left;
+        color: #222;
+    }
+    .table_b_ttext2lb {
+        font-family: "Segoe UI", Arial, Geneva, Helvetica, Verdana, sans-serif;
+        font-size: 12px;
+        font-weight: bold;
+        text-align: left;
+        color: #888;
+        text-decoration: none;
+    }
+    .table_a_ttext1lb {
+        font-family: "Segoe UI", Arial, Geneva, Helvetica, Verdana, sans-serif;
+        font-size: 11px;
+        font-weight: bold;
+        text-align: left;
+        color: #888;
+        text-decoration: none;
+    }
+
+    .poli, .poli2 {
+        font-family: "Segoe UI", "Arial Rounded MT Bold", Arial, Verdana, sans-serif;
+        font-size: 10px;
+        color: #222;
+        text-align: left;
+    }
+    .more, .more2 {
+        font-family: "Segoe UI", "Arial Rounded MT Bold", Arial, Verdana, sans-serif;
+        font-size: 10px;
+        color: #e64a19;
+        text-align: left;
+    }
+    .printoutpoli {
+        font-family: "Segoe UI", Arial, Verdana, sans-serif;
+        font-size: 20px;
+        font-weight: bold;
+        color: #222;
+        text-align: left;
+    }
+    .printoutmore {
+        font-family: "Segoe UI", "Arial Rounded MT Bold", Arial, Verdana, sans-serif;
+        font-size: 10px;
+        color: #e64a19;
+        text-align: left;
+    }
+    .copyright {
+        font-family: "Segoe UI", Arial, Verdana, sans-serif;
+        font-size: 10px;
+        color: #7d7d7d;
+        text-align: left;
+    }
+    .sponsor {
+        font-family: "Segoe UI", Arial, Geneva, Helvetica, Verdana, sans-serif;
+        font-size: 10px;
+        color: #2a3afa;
+        text-decoration: none;
+        text-align: left;
+    }
+
+    /* ---------- BAŞLIK & ARA BAŞLIK SINIFLARI ---------- */
+    .Baslik1 {
+        font-family: "Segoe UI", Verdana, Arial, sans-serif;
+        font-size: 12px;
+        font-weight: bold;
+        color: #e64a19;
+        background-color: #e0e0e0;
+        line-height: 20px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        padding: 4px 8px;
+    }
+    .Baslik2 {
+        font-family: "Segoe UI", Geneva, Arial, sans-serif;
+        font-size: 11px;
+        font-weight: bold;
+        color: #444;
+        background-color: #eaeaea;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        padding: 3px 8px;
+    }
+    .AraBaslik1 {
+        font-family: "Segoe UI", Verdana, Arial, sans-serif;
+        font-size: 11px;
+        font-weight: bold;
+        background-color: #aecbe7;
+        color: #555;
+        text-indent: 5px;
+        border: 1px solid #99b8d4;
+        border-radius: 4px;
+        padding: 3px 6px;
+    }
+    .AraBaslik2 {
+        font-family: "Segoe UI", Verdana, Arial, sans-serif;
+        font-size: 10px;
+        font-weight: bold;
+        background-color: #c0d8ef;
+        color: #666;
+        border: 1px solid #aecbe7;
+        border-radius: 4px;
+        padding: 2px 6px;
+    }
+    .AraBaslik11 {
+        font-family: "Segoe UI", Verdana, Arial, sans-serif;
+        font-size: 12px;
+        font-weight: bold;
+        background-color: #b0b0b0;
+        color: #333;
+        border: 2px solid #999;
+        border-radius: 4px;
+        padding: 4px 8px;
+    }
+    .AraBaslik22 {
+        font-family: "Segoe UI", Verdana, Arial, sans-serif;
+        font-size: 10px;
+        font-weight: bold;
+        background-color: #c0c0c0;
+        color: #333;
+        border: 2px solid #aaa;
+        border-radius: 4px;
+        padding: 2px 6px;
+    }
+    .Baslik3 {
+        font-family: "Segoe UI", Verdana, Arial, sans-serif;
+        font-size: 16px;
+        font-weight: bold;
+        color: #333;
+        background-color: #d0d0d0;
+        border: 2px solid #bbb;
+        border-radius: 4px;
+        padding: 4px 10px;
+    }
+
+    /* ---------- DİĞER ÖZEL SINIFLAR ---------- */
+    .Yazi1 {
+        font-family: "Segoe UI", Verdana, Arial, sans-serif;
+        font-size: 10px;
+        color: #333;
+        background-color: #ffffff;
+    }
+    .Yazi2 {
+        font-family: "Segoe UI", Verdana, Arial, sans-serif;
+        font-size: 11px;
+        color: #333;
+        border: none;
+    }
+    .Yazi3bold {
+        font-family: "Segoe UI", Arial, Verdana, sans-serif;
+        font-size: 10px;
+        font-weight: bold;
+        color: #333;
+        border: none;
+    }
+    .Yazi3boldwhite {
+        font-family: "Segoe UI", Arial, Verdana, sans-serif;
+        font-size: 10px;
+        font-weight: bold;
+        color: #ffffff;
+        border: none;
+    }
+    .Yazi3normal {
+        font-family: "Segoe UI", Arial, Verdana, sans-serif;
+        font-size: 10px;
+        color: #333;
+        border: none;
+    }
+    .Yazi3bggrey {
+        font-family: "Segoe UI", Verdana, Arial, sans-serif;
+        font-size: 10px;
+        font-weight: normal;
+        color: #333;
+        background-color: #cccccc;
+        border: 2px solid #bbb;
+        border-radius: 4px;
+        padding: 2px 6px;
+    }
+
+    /* ---------- TABLO HÜCRE SINIFLARI ---------- */
+    .td1, .td2, .td3, .td4, .td5, .tdgrey, .tdlightgrey {
+        font-family: "Segoe UI", Verdana, Arial, sans-serif;
+        font-size: 10px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        padding: 4px 6px;
+        transition: background 0.2s ease;
+    }
+    .td1 { background-color: #cccccc; color: #333; }
+    .td2 { background-color: #e4e4e4; color: #333; }
+    .td3 { 
+        background-color: #cccccc; 
+        color: #6699cc; 
+        font-weight: bold;
+        text-decoration: none;
+    }
+    .td4 { 
+        background-color: #e4e4e4; 
+        color: #000; 
+        font-weight: bold;
+        text-decoration: none;
+    }
+    .td5 { background-color: transparent; color: #333; border: 2px solid #ccc; }
+    .tdgrey { background-color: #cccccc; color: #333; }
+    .tdlightgrey { background-color: #e4e4e4; color: #000; }
+
+    .td1:hover, .td2:hover, .td3:hover, .td4:hover, .td5:hover,
+    .tdgrey:hover, .tdlightgrey:hover {
+        background: #f9fec3;
+    }
+
+    /* ---------- TABLO TÜRÜ SINIFLARI ---------- */
+    .tdtree1 {
+        font-family: "Segoe UI", Verdana, Arial, sans-serif;
+        font-size: 11px;
+        font-weight: bold;
+        color: #333;
+        background-color: #cccccc;
+        border: 2px solid #bbb;
+        border-radius: 4px;
+        padding: 2px 6px;
+    }
+    .tdtree2 {
+        font-family: "Segoe UI", Verdana, Arial, sans-serif;
+        font-size: 11px;
+        font-weight: bold;
+        color: #666;
+        background-color: #e4e4e4;
+        border: 2px solid #ccc;
+        border-radius: 4px;
+        padding: 2px 6px;
+    }
+    .tdtree3 {
+        font-family: "Segoe UI", Verdana, Arial, sans-serif;
+        font-size: 11px;
+        font-weight: bold;
+        color: #333;
+    }
+    .MiddleFontGrey {
+        font-family: "Segoe UI", Verdana, Arial, sans-serif;
+        font-size: 11px;
+        color: #a1a1a1;
+        border: none;
+    }
+
+    /* ---------- TABLO TASARIMI (taxs) ---------- */
+    table.taxs {
+        border-width: 0;
+        border-spacing: 0;
+        border-collapse: separate;
+        background-color: white;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+    }
+    table.taxs th {
+        font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+        font-size: 10px;
+        font-weight: bold;
+        color: #000;
+        background-color: #eeeeee;
+        border: 1px solid #bbb;
+        border-radius: 6px;
+        padding: 4px 8px;
+    }
+    table.taxs td {
+        font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+        font-size: 10px;
+        color: #000;
+        background-color: white;
+        border: 1px solid #bbb;
+        border-radius: 6px;
+        padding: 4px 8px;
+    }
+
+    /* ---------- DİĞER ARAYÜZ ELEMANLARI ---------- */
+    .contract {
+        font-family: "Segoe UI", Verdana, Arial, sans-serif;
+        font-size: 11px;
+        font-weight: normal;
+        line-height: 10px;
+        color: #000;
+    }
+    .pagebreak {
+        page-break-after: always;
+    }
+
+    /* ---------- BUTONLAR ---------- */
+    .Button1, .Button2 {
+        display: inline-block;
+        padding: 6px 16px;
+        border: 1px solid #d0d0d0;
+        border-radius: 6px;
+        background: #f1fef1;
+        font-family: "Segoe UI", Verdana, Arial, sans-serif;
+        font-size: 13px;
+        font-weight: 600;
+        color: #2c3e50;
+        cursor: pointer;
+        transition: all 0.2s ease;
+    }
+    .Button1:hover, .Button2:hover {
+        border-color: #e64a19;
+        background: #fff0e6;
+    }
+    .Button1:focus, .Button2:focus {
+        border-color: #888;
+        background: #f9fec3;
+        outline: none;
+        box-shadow: 0 0 0 3px rgba(230, 74, 25, 0.2);
+    }
+
+    /* ---------- FORM ELEMANLARI ---------- */
+    input[type="text"],
+    input[type="password"],
+    input[type="file"],
+    select,
+    textarea {
+        width: 100%;
+        max-width: 400px;
+        padding: 8px 12px;
+        border: 1px solid #d0d0d0;
+        border-radius: 6px;
+        background: #f1fef1;
+        font-family: "Segoe UI", Arial, sans-serif;
+        font-size: 14px;
+        transition: all 0.2s ease;
+    }
+    input[type="text"]:hover,
+    input[type="password"]:hover,
+    input[type="file"]:hover,
+    select:hover,
+    textarea:hover {
+        border-color: #e64a19;
+    }
+    input[type="text"]:focus,
+    input[type="password"]:focus,
+    input[type="file"]:focus,
+    select:focus,
+    textarea:focus {
+        border-color: #888;
+        background: #f9fec3;
+        outline: none;
+        box-shadow: 0 0 0 3px rgba(230, 74, 25, 0.15);
+    }
+    input[type="password"]:focus {
+        background: #ffe2c3;
+    }
+    textarea {
+        min-height: 80px;
+        resize: vertical;
+    }
+
+    /* ---------- BUTON3 (özel) ---------- */
+    .Button3 {
+        font-family: "Segoe UI", Verdana, Arial, sans-serif;
+        font-size: 12px;
+        font-weight: bold;
+        color: #000;
+        background-color: #dadada;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        padding: 4px 12px;
+        cursor: pointer;
+        transition: background 0.2s ease;
+    }
+    .Button3:hover {
+        background-color: #c0c0c0;
+    }
+
+    /* ---------- TH SINIFLARI (tablo başlıkları) ---------- */
+    .th, .th2, .th3, .thyellow, .thblue, .thred {
+        font-family: "Segoe UI", Verdana, Arial, sans-serif;
+        font-weight: bold;
+        color: #666;
+        background-color: #d3dce3;
+        border: 2px solid #b0c4d0;
+        border-radius: 4px;
+        padding: 4px 8px;
+    }
+    .th2 { background-color: #d3dce3; }
+    .th3 { background-color: #66ff99; color: #666; }
+    .thyellow { background-color: #ffff99; font-size: 11px; }
+    .thblue { background-color: #d6dfe7; font-size: 11px; }
+    .thred { background-color: #f5d8c2; font-size: 11px; }
+
+    /* ---------- DİĞER ÖZEL SINIFLAR ---------- */
+    .SectionLink, .SectionLink0, .SectionLinkGrey, .SectionLink2 {
+        font-family: "Segoe UI", Verdana, Arial, sans-serif;
+        font-size: 12px;
+        font-weight: bold;
+        color: #333;
+        border: none;
+        padding: 2px 4px;
+    }
+    .SectionLink { border-color: #fff #000 #000 #fff; border-style: none; }
+    .SectionLink0 { color: #666; }
+    .SectionLinkGrey { color: #cccccc; }
+    .SectionLink2 { color: #333; }
+    .SectionLink1 {
+        font-family: "Segoe UI", Verdana, Arial, sans-serif;
+        font-size: 12px;
+        font-weight: bold;
+        color: #ff6600;
+        background-color: #e5e5e5;
+        border: 2px groove #ccc;
+        border-radius: 4px;
+        padding: 2px 8px;
+    }
+    .SubSectionLink {
+        font-family: "Segoe UI", Verdana, Arial, sans-serif;
+        font-size: 10px;
+        font-weight: bold;
+        text-transform: capitalize;
+        color: #666;
+    }
+    .middot {
+        font-family: "Segoe UI", Verdana, Arial, sans-serif;
+        font-size: 10px;
+        color: #ff9900;
+        text-decoration: none;
+    }
+    .MENU {
+        font-family: "Segoe UI", Verdana, Arial, sans-serif;
+        font-size: 11px;
+        font-weight: bold;
+        color: #333;
+        background-color: #ddd;
+        border: 2px solid #ccc;
+        border-radius: 4px;
+        padding: 2px 6px;
+    }
+    .AHover {
+        font-family: "Segoe UI", Verdana, Arial, sans-serif;
+        font-size: 10px;
+        font-weight: bold;
+        background-color: #999;
+        border: 2px solid #888;
+        border-radius: 4px;
+        width: 200px;
+        padding: 4px;
+    }
+    .Degisken {
+        font-family: "Segoe UI", Verdana, Arial, sans-serif;
+        font-size: 10px;
+        font-weight: bold;
+        background-color: #eee;
+        color: #000;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        padding: 2px 6px;
+    }
+    .back {
+        font-family: "Segoe UI", Verdana, Arial, sans-serif;
+        font-size: 10px;
+        font-weight: bold;
+        color: #003399;
+        background-color: #999;
+        border: 2px solid #777;
+        border-radius: 4px;
+        padding: 2px 8px;
+    }
+    .FormWhite {
+        font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+        font-size: 12px;
+        color: #333;
+        background-color: #fff;
+    }
+    .FormBlueHead1 {
+        font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+        font-size: 12px;
+        font-weight: bold;
+        background-color: #6699cc;
+        color: #fff;
+        border: 1px solid #5588bb;
+        border-radius: 4px;
+        height: 25px;
+        padding: 2px 8px;
+    }
+    .FormBlueLeft {
+        font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+        font-size: 12px;
+        color: #333;
+        background-color: #c5d8eb;
+        border: 1px solid #a0bcd6;
+        border-radius: 4px;
+        padding: 4px 8px;
+    }
+    .FormBlueRight {
+        font-family: "Segoe UI", Verdana, Arial, sans-serif;
+        font-size: 12px;
+        color: #333;
+        background-color: #ececff;
+        border: 1px solid #d0d0f0;
+        border-radius: 4px;
+        padding: 4px 8px;
+    }
+
+    /* ---------- UYARI VE BAŞARI SINIFLARI ---------- */
+    .attension1 {
+        color: #000;
+        background-color: #ffcccc;
+        font-weight: bold;
+        border: 1px solid #cc0000;
+        border-radius: 4px;
+        padding: 2px 8px;
+        font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+        font-size: 10px;
+    }
+    .success1 {
+        color: #000;
+        background-color: #ccffcc;
+        font-weight: bold;
+        border: 1px solid #00aa00;
+        border-radius: 4px;
+        padding: 2px 8px;
+        font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+        font-size: 10px;
+    }
+    .RoundRect {
+        color: #000;
+        background-color: #ffcccc;
+        font-weight: bold;
+        font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+        font-size: 12px;
+        border: 5px ridge #cc0000;
+        border-radius: 12px;
+        cursor: crosshair;
+        padding: 4px 12px;
+        /* filter: BlendTrans(Duration=12); – kaldırıldı, IE özel */
+    }
+  </style>
+  <link rel="alternate" type="application/rss+xml" title="RSS | Ürünler" href="http://website.local/~ferditekin/?P=1009065&amp;F=ürünler.xml"/>
+  <link rel="canonical" href="http://website.local/~ferditekin/index.php"/>
+  <title>Ürünler</title>
+</head>
+<body>
+<table class="table_a_rthv" style="margin: 0 auto; border-collapse: separate; border-spacing: 0;" cellpadding="0" cellspacing="0">
+  <tbody>
+    <tr>
+      <td class="table_a_rlt"/>
+      <td class="table_a_rvt"/>
+      <td class="table_a_rrt"/>
+    </tr>
+    <tr>
+      <td class="table_a_rhl"/>
+      <td class="table_a_rthl"> </td>
+      <td class="table_a_rhr"/>
+    </tr>
+    <tr>
+      <td class="table_a_rhl"/>
+      <td class="table_a_rvb"/>
+      <td class="table_a_rhr"/>
+    </tr>
+    <tr class="table_a_rthvb">
+      <td class="table_a_rhl"/>
+      <td rowspan="2" class="table_a_rthvb"><span class="table_b_ttext2lb"><a href="http://website.local/~ferditekin/?P=1009010&amp;F=anasayfa.xhtml" title="Anasayfa" class="table_b_ttext2lb">Anasayfa</a> | <a href="http://website.local/~ferditekin/?P=10090114&amp;F=i̇letişim.xhtml" title="İletişim" class="table_b_ttext2lb">İletişim</a> | <a href="http://website.local/~ferditekin/?P=1000115&amp;F=products.xhtml" title="Dil : us"><img src="http://website.local/~ferditekin/img/template/design1/us.gif" alt="Language"/></a> <a href="http://website.local/~ferditekin/?P=1004415&amp;F=products.xhtml" title="Dil : en"><img src="http://website.local/~ferditekin/img/template/design1/en.gif" alt="Language"/></a> </span></td>
+      <td class="table_a_rhr"/>
+    </tr>
+    <tr style="background-color: #e1e1e1;">
+      <td class="table_b_rlb"/>
+      <td class="table_b_rrb"/>
+    </tr>
+    <tr style="height: 1px;">
+      <td/>
+      <td/>
+      <td/>
+    </tr>
+    <tr>
+      <td class="table_a_rlt"/>
+      <td class="table_a_rvt"/>
+      <td class="table_a_rrt"/>
+    </tr>
+    <tr>
+      <td class="table_a_rhl"/>
+      <td class="table_a_ttext1">
+      <table width="100%">
+        <tbody>
+          <tr>
+            <td valign="top" style="width: 130px;">
+            <table cellpadding="0" cellspacing="0" width="100%">
+              <tbody>
+                <tr style="background-color: #e1e1e1;">
+                  <td class="table_a_rlt"/>
+                  <td class="table_a_rvt"/>
+                  <td class="table_a_rrt"/>
+                </tr>
+                <tr style="background-color: #e1e1e1;">
+                  <td class="table_a_rhl"/>
+                  <td class="table_a_ttext1" style="border-collapse: separate; border-spacing: 0;">
+<a href="javascript:history.back(1)" title="Geri"><img style="width: 16px; height: 16px; border: 0px;" alt="Geri" src="http://website.local/~ferditekin/img/template/design1/16-arrow-left.gif"/></a>
+<a href="javascript:history.forward(1)" title="İleri"><img style="width: 16px; height: 16px; border: 0px;" alt="İleri" src="http://website.local/~ferditekin/img/template/design1/16-arrow-right.gif"/></a>
+<a href="http://website.local/~ferditekin/?P=1009010&amp;F=anasayfa.xhtml" title="Anasayfa"><img style="width: 16px; height: 16px; border: 0px;" alt="Yukarı" src="http://website.local/~ferditekin/img/template/design1/16-em-open.gif"/></a>
+<!-- <a href="http://website.local/~ferditekin/?P=1009075&amp;F=%C3%BCr%C3%BCnler.xhtml" title="Sık kullanılanlar"><img style="width: 16px; height: 16px; border: 0px;" alt="Sık kullanılanlar" src="http://website.local/~ferditekin/img/template/design1/16-star-hot.gif" /></a> -->
+<a href="http://website.local/~ferditekin/?P=1009075&amp;F=ürünler.xhtml" title="XHTML | Ürünler"><img style="width: 16px; height: 16px; border: 0px;" alt="XHTML" src="http://website.local/~ferditekin/img/template/design1/16-star-hot.gif"/></a>
+<a href="http://website.local/~ferditekin/?P=1009025&amp;F=ürünler.xhtml" title="Pdf | Ürünler"><img style="width: 16px; height: 16px; border: 0px;" alt="Pdf" src="http://website.local/~ferditekin/img/template/design1/page_white_acrobat.gif"/></a>
+<a href="http://website.local/~ferditekin/?P=1009035&amp;F=ürünler.xhtml" title="Yazdır | Ürünler"><img style="width: 16px; height: 16px; border: 0px;" alt="Yazdır" src="http://website.local/~ferditekin/img/template/design1/printer.gif"/></a>
+         				  </td>
+                  <td class="table_a_rhr"/>
+                </tr>
+                <tr style="background-color: #e1e1e1;">
+                  <td class="table_a_rlb"/>
+                  <td class="table_a_rvb"/>
+                  <td class="table_a_rrb"/>
+                </tr>
+			    <tr style="height: 1px;">
+			      <td/>
+			      <td/>
+			      <td/>
+			    </tr>
+                <tr style="background-color: #efefef;">
+                  <td class="table_a_rlt"/>
+                  <td class="table_a_rvt"/>
+                  <td class="table_a_rrt"/>
+                </tr>
+                <tr style="background-color: #efefef;">
+                  <td class="table_a_rhl"/>
+                  <td class="table_a_ttext1b">
+                  • <a href="http://website.local/~ferditekin/?P=1009010&amp;F=anasayfa.xhtml" class="table_a_ttext1lb" title="Anasayfa">Anasayfa</a><br/>• <a href="http://website.local/~ferditekin/?P=1009015&amp;F=ürünler.xhtml" class="table_a_ttext1lb" title="Ürünler">Ürünler</a><br/>• <a href="http://website.local/~ferditekin/?P=1009016&amp;F=mtbf.hesaplama.sistemi.xhtml" class="table_a_ttext1lb" title="MTBF Hesaplama Sistemi">MTBF Hesaplama Sistemi</a><br/>• <a href="http://website.local/~ferditekin/?P=1009017&amp;F=transport.xhtml" class="table_a_ttext1lb" title="TRANSPORT">TRANSPORT</a><br/>• <a href="http://website.local/~ferditekin/?P=10090139&amp;F=refund.xhtml" class="table_a_ttext1lb" title="REFUND">REFUND</a><br/>                  </td>
+                  <td class="table_a_rhr"/>
+                </tr>
+                <tr style="background-color: #efefef;">
+                  <td class="table_a_rlb"/>
+                  <td class="table_a_rvb"/>
+                  <td class="table_a_rrb"/>
+                </tr>
+			    <tr style="height: 1px;">
+			      <td/>
+			      <td/>
+			      <td/>
+			    </tr>
+                <tr style="background-color: #e1e1e1;">
+                  <td class="table_a_rlt"/>
+                  <td class="table_a_rvt"/>
+                  <td class="table_a_rrt"/>
+                </tr>
+                <tr style="background-color: #e1e1e1;">
+                  <td class="table_a_rhl"/>
+                  <td class="table_a_ttext1">Sponsor bağlantılar<br/>
+                  <a href="http://website.local/~ferditekin/" title="Polimore" class="sponsor"><b>Polimore</b><br/><img src="http://website.local/~ferditekin/img/sponsor/polimore.1.png" style="border: 0px;" alt="Polimore" width="120" height="40"/><br/></a><br/>
+                  </td>
+                  <td class="table_a_rhr"/>
+                </tr> 
+                <tr style="background-color: #e1e1e1;"> 
+                  <td class="table_a_rlb"/>
+                  <td class="table_a_rvb"/>
+                  <td class="table_a_rrb"/>
+                </tr>
+			    <tr style="height: 1px;">
+			      <td/>
+			      <td/>
+			      <td/>
+			    </tr>
+                <tr style="background-color: #efefef;">
+                  <td class="table_a_rlt"/>
+                  <td class="table_a_rvt"/>
+                  <td class="table_a_rrt"/>
+                </tr>
+                <tr style="background-color: #efefef;">
+                  <td class="table_a_rhl">
+                  </td>
+                  <td>
+<a href="javascript:history.back(1)" title="Geri"><img style="width: 16px; height: 16px; border: 0px;" alt="Geri" src="http://website.local/~ferditekin/img/template/design1/16-arrow-left.gif"/></a>
+<a href="javascript:history.forward(1)" title="İleri"><img style="width: 16px; height: 16px; border: 0px;" alt="İleri" src="http://website.local/~ferditekin/img/template/design1/16-arrow-right.gif"/></a>
+<a href="http://website.local/~ferditekin/?P=1009010&amp;F=anasayfa.xhtml" title="Anasayfa"><img style="width: 16px; height: 16px; border: 0px;" alt="Yukarı" src="http://website.local/~ferditekin/img/template/design1/16-em-open.gif"/></a>
+<a href="http://website.local/~ferditekin/?P=1009065&amp;F=ürünler.xml" title="Rss : Ürünler"><img src="http://website.local/~ferditekin/img/template/design1/feed.gif" alt="Rss" style="width: 16px; height: 16px; border: 0px;"/></a>
+<a href="http://website.local/~ferditekin/?P=1009025&amp;F=ürünler.xhtml" title="Pdf : Ürünler"><img style="width: 16px; height: 16px; border: 0px;" alt="Pdf" src="http://website.local/~ferditekin/img/template/design1/page_white_acrobat.gif"/></a>
+<a href="http://website.local/~ferditekin/?P=1009035&amp;F=ürünler.xhtml" title="Yazdır : Ürünler"><img style="width: 16px; height: 16px; border: 0px;" alt="Yazdır" src="http://website.local/~ferditekin/img/template/design1/printer.gif"/></a>
+                  </td>
+                  <td class="table_a_rhr"/>
+                </tr>
+                <tr style="background-color: #efefef;">
+                  <td class="table_a_rlb"/>
+                  <td class="table_a_rvb"/>
+                  <td class="table_a_rrb"/>
+                </tr>
+              </tbody>
+            </table>
+            </td>
+            <td valign="top">
+            <table cellpadding="0" cellspacing="0" width="100%">
+              <tbody>
+                <tr>
+                  <td class="table_b_rlt"/>
+                  <td class="table_b_rvt"/>
+                  <td class="table_b_rrt"/>
+                </tr>
+                <tr>
+                  <td class="table_b_rhl"/>
+                  <td class="table_b_ttext1j" valign="top">
+                  <strong>Ürünler</strong> <br/> <br/><table width="100%">
+<tr valign="top">
+<td style="margin: 0; border-collapse: collapse; border-spacing: 0;"><a href="http://website.local/~ferditekin/?P=1009016" title="MTBF Hesaplama Sistemi (MTBF Calculator)"><img src="http://website.local/~ferditekin/img/template/design1/mtbf.jpg" style="width: 150px; height: 200px; border: 0px;" alt="MTBF Hesaplama Sistemi (MTBF Calculator)"/></a>
+</td><td><b>MTBF Hesaplama Sistemi (MTBF Calculator)</b><br/>
+  • Kalite kontrol ve tasarım yetersizlikleri.<br/> 
+  • Bakım planlama ve parça değiştirme stratejileri.<br/> 
+  • Yedek parça stoklama tahminleri.<br/> 
+  • Garanti süresi analizleri.<br/>
+  • Hata Ağacı Analizi.<br/> 
+  • Olay Ağacı Analizi.<br/>
+  • MTBF Analizi.<br/> 
+  • COST Analizi.<br/>  
+  • FIT Analizi.<br/>
+  • PFTA Analizi.<br/>     
+<b>Online erişim:</b><br/> 
+  • <a href="http://website.local/~ferditekin/mtbf/?P=2009010" class="table_a_ttext1lb" title="MTBF Hesaplama Sistemi">Kullanıcı Adı: guest, Şifre: guest</a><br/>
+<b>İş Versiyonu:</b><br/>  • <a href="http://website.local/~ferditekin/mtbf/MTBF%20Calculator%20(Business).pdf" class="table_a_ttext1lb" title="MTBF Calculator (İş)">MTBF Calculator (İş)</a><br/>
+<b>Kullanım Klavuzu:</b><br/>  • <a href="http://website.local/~ferditekin/mtbf/MTBF.Calculator.pdf" class="table_a_ttext1lb" title="MTBF Calculator (Kullanım Klavuzu)">MTBF Calculator (Kullanım Klavuzu)</a><br/>
+<b>Windows Erişim Arayüzü:</b><br/>  •<a href="http://website.local/~ferditekin/mtbf/MTBFCalc.exe" class="table_a_ttext1lb" title="MTBF Calculator 1.0">MTBFCalc.exe</a>
+</td>
+<td style="margin: 0; border-collapse: collapse; border-spacing: 0;"><a href="http://website.local/~ferditekin/?P=1009017" title="TRANSPORT (Taşımacılık Sistemi)"><img src="http://website.local/~ferditekin/img/template/design1/transport.jpg" style="width: 150px; height: 200px; border: 0px;" alt="TRANSPORT (Taşımacılık Sistemi)"/></a>
+</td><td><b>TRANSPORT (Taşımacılık Sistemi)</b><br/>
+  • Öğrenci Taşımacılığı<br/>
+  • Kamu Personeli Taşımacılığı<br/>
+  • Özel Sektör Personeli Taşımacılığı<br/>
+  • Personel Taşımacılığı<br/>
+  • Tur Taşımacılığı<br/>
+  • Araç Kiralama<br/>
+  • Organizasyonel Taşımacılıklar<br/>
+  • Kısa ve Uzun Dönemlik Taşımacılıklar<br/>
+<b>Online erişim:</b><br/> 
+  • <a href="http://website.local/~ferditekin/transport" class="table_a_ttext1lb" title="Polimore TRANSPORT">Kullanıcı Adı: guest, Şifre: guest</a><br/>
+</td></tr><tr valign="top">
+<td style="margin: 0; border-collapse: collapse; border-spacing: 0;"><br/> <br/> <a href="http://website.local/~ferditekin/?P=10090139" title="REFUND (Geri Ödeme Kontrol Sistemi)"><img src="http://website.local/~ferditekin/img/template/design1/refund.jpg" style="width: 150px; height: 200px; border: 0px;" alt="REFUND (Geri Ödeme Kontrol Sistemi)"/></a>
+</td><td><br/> <br/> <b>REFUND (Geri Ödeme Kontrol Sistemi)</b><br/>
+  • Havaalanında Fatura Kontrolü<br/>
+  • Gümrük İşlemleri Kontrolü<br/>
+  • Havaalanı Saha Personeli Kontrolü <br/>
+  • Havaalanı Saha İşlemleri Kontrolü<br/>
+  • Merkezden Bayi Kontrolü<br/>
+  • Online Fatura Süreci Denetimi<br/>
+  • Merkez İcmal İşlemleri<br/>
+  • Fatura Durum Raporları<br/>
+<b>Online erişim:</b><br/> 
+  • <a href="http://website.local/~ferditekin/refund" class="table_a_ttext1lb" title="Polimore REFUND">REFUND</a><br/>
+<b>İş Versiyonu:</b><br/>  • <a href="http://website.local/~ferditekin/refund/REFUND%20(Business).pdf" class="table_a_ttext1lb" title="REFUND (İş)">REFUND (İş)</a>
+</td>
+<td style="margin: 0; border-collapse: collapse; border-spacing: 0;">
+</td><td>
+</td>
+</tr>
+</table><br/> <br/>		              </td>
+                  <td class="table_b_rhr"/>
+                </tr>
+                <tr>
+                  <td class="table_b_rlb"/>
+                  <td class="table_b_rvb"/>
+                  <td class="table_b_rrb"/>
+                </tr>
+              </tbody>
+            </table>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+      </td>
+      <td class="table_a_rhr"/>
+    </tr>
+    <tr>
+      <td class="table_a_rlb"/>
+      <td class="table_a_rvb"/>
+      <td class="table_a_rrb"/>
+    </tr>
+    <tr style="height: 1px;">
+      <td/>
+      <td/>
+      <td/>
+    </tr>
+    <tr style="background-color: #dedefe;">
+      <td class="table_a_rlt"/>
+      <td class="table_a_rvt"/>
+      <td class="table_a_rrt"/>
+    </tr>
+    <tr class="table_a_rthvr">
+      <td class="table_a_rhl"/>
+      <td class="copyright">
+        <table cellpadding="0" cellspacing="0" width="100%">
+          <tr>
+            <td><a href="http://website.local/~ferditekin/"><span class="poli">Poli</span><span class="more">more</span></a><span class="copyright"> © 2026<br/></span><span class="copyright">Tüm hakları saklıdır.</span></td>
+            <td style="text-align: right;">
+                <a href="https://validator.w3.org/check?uri=referer"><img src="https://www.w3.org/Icons/valid-xhtml11" alt="Valid XHTML 1.1" height="31" width="88"/></a>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td class="table_a_rhr"/>
+    </tr>
+    <tr>
+      <td class="table_a_rlb"/>
+      <td class="table_a_rvb"/>
+      <td class="table_a_rrb"/>
+    </tr>
+  </tbody>
+</table>
+</body>
+</html>

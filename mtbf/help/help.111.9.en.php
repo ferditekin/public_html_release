@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "USB Connectors";
+$Message = "The Universal Serial Bus is a serial bus standard to interface devices, founded in 1996. It is currently widely used among PCs, Apple Macintosh and many other devices. There are several types of USB connectors, and some have been added as the specification has progressed. The most commonly used is the (male) series 'A' plug on peripherals. It is a 4-pin connector, surrounded by a shield. There are several other connectors in use, such as the series 'B' plug, the Mini-B plug (added in USB 2.0), the mini-A and mini-AB plug (Added in the On-The-Go Supplement to the USB 2.0 Specification).";
+?>

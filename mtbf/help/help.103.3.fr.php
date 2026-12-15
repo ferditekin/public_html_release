@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Vague";
+$Message = "Une vague est une perturbation qui propage par l'espace ou le spacetime, transférant souvent l'énergie. Tandis qu'une vague mécanique existe dans un milieu (qui sur la déformation est capable de produire les forces de reconstitution élastiques), ondule du rayonnement électromagnétique (et du rayonnement probablement de la gravité) peut voyager par le vide, c'est-à-dire, sans milieu. Les vagues voyagent et transfèrent l'énergie à partir d'un point à l'autre, avec peu ou pas de déplacement permanent des particules du milieu (il y a peu ou pas de transport de masse associé) ; au lieu de cela il y a des oscillations autour des positions fixes. <br><br> Pendant beaucoup d'années, les scientifiques avaient essayé d'établir le problème du transfert d'énergie à partir d'un endroit à l'autre - énergie particulièrement de bruit et de lumière.";
+?>

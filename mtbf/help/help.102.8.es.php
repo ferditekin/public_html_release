@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Transistor de ensambladura bipolar";
+$Message = "Un transistor de ensambladura bipolar (BJT) es un tipo de transistor. Es un dispositivo del tres-terminal construido del material dopado del semiconductor y puede ser utilizado en usos que amplifican o que cambian. Los transistores bipolares son así que nombrado porque su operación implica electrones y los agujeros. <br/><br/> Aunque una parte pequeña de la corriente del emisor de base es llevada por los portadores de mayoría, la corriente principal es llevada por los portadores de la minoría en la base, y así que BJTs se clasifica como dispositivos del “minoría-portador”.";
+?>

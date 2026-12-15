@@ -1,0 +1,20 @@
+﻿<?php
+$Title = "Transistor";
+$Message = "A transistor is a semiconductor device that uses a small amount of voltage or electrical current to control a larger change in voltage or current. Because of its fast response and accuracy, it may be used in a wide variety of applications, including amplification, switching, voltage stabilization, signal modulation, and as an oscillator. The transistor is the fundamental building block of both digital and analog circuits — the circuitry that governs the operation of computers, cellular phones, and all other modern electronics. Transistors may be packaged individually or as part of an integrated circuit chip, which may hold thousands of transistors in a very small area.
+<br/><br/>
+Modern transistors are divided into two main categories: bipolar junction transistors (BJTs) and field effect transistors (FETs). Application of current in BJTs and voltage in FETs between the input and common terminals increases the conductivity between the common and output terminals, thereby controlling current flow between them.
+<br/><br/>
+The term 'Transistor' originally referred to the point contact type, but these only saw very limited commercial application, being replaced by the much more practical bipolar junction types in the early 1950s. Ironically both the term 'Transistor' itself and the schematic symbol most widely used for it today are the ones that specifically referred to these long-obsolete devices;[1] attempts at introducing more accurate versions have come to nothing.
+<br/><br/>
+For more details on the operation of these two types of transistors, see field effect transistor and bipolar junction transistor.
+<br/><br/>
+In analog circuits, transistors are used in amplifiers, (direct current amplifiers, audio amplifiers, radio frequency amplifiers), and linear regulated power supplies. Transistors are also used in digital circuits where they function as electronic switches, but rarely as discrete devices, almost always being incorporated in Monolithic Integrated Circuits. Digital circuits include logic gates, random access memory (RAM), microprocessors, and digital signal processors (DSPs).
+<br/><br/>
+The transistor is considered by many to be one of the greatest inventions in modern history, ranking in importance with the printing press, car and telephone. It is the key active component in practically all modern electronics. Its importance in today's society rests on its ability to be mass produced using a highly automated process (fabrication) that achieves vanishingly low per-transistor costs.
+<br/><br/>
+Although millions of individual (known as discrete) transistors are still used, the vast majority of transistors are fabricated into integrated circuits (often abbreviated as IC and also called microchips or simply chips) along with diodes, resistors, capacitors and other electronic components to produce complete electronic circuits. A logic gate comprises of about twenty transistors whereas an advanced microprocessor, as of 2006, can use as many as 1.7 billion transistors (MOSFETs).
+<br/><br/>
+The transistor's low cost, flexibility and reliability have made it a universal device for non-mechanical tasks, such as digital computing. Transistorized circuits have replaced electromechanical devices for the control of appliances and machinery as well. It is often less expensive and more effective to use a standard microcontroller and write a computer program to carry out a control function than to design an equivalent mechanical control function.
+<br/><br/>
+Because of the low cost of transistors and hence digital computers, there is a trend to digitize information. With digital computers offering the ability to quickly find, sort and process digital information, more and more effort has been put into making information digital. As a result, today, much media data is delivered in digital form, finally being converted and presented in analog form by computers. Areas influenced by the Digital Revolution include television, radio, and newspapers.";
+?>

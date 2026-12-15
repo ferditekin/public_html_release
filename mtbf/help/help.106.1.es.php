@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Condensador";
+$Message = "Un condensador es un dispositivo eléctrico que puede almacenar energía en el campo eléctrico entre un par de conductores de cerca espaciados (llamados las “placas”). Cuando el voltaje se aplica al condensador, las cargas eléctricas de magnitud igual, pero enfrente de la polaridad, acumulación en cada placa. <br/><br/> Los condensadores se utilizan en circuitos eléctricos como dispositivos del almacenamiento de energía. Pueden también ser utilizados para distinguir entre de alta frecuencia y las señales de baja frecuencia y ésta los hace útiles en filtros electrónicos. <br/><br/> Los condensadores se refieren de vez en cuando como condensadores. Esto ahora se considera un término anticuado.";
+?>

@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Onda";
+$Message = "Un'onda è una dispersione che si propaga attraverso spazio o spacetime, trasferente spesso l'energia. Mentre un'onda meccanica esiste in un mezzo (che su deformazione è capace di produrre le forze di ristabilimento elastiche), fluttua di radiazione elettromagnetica (e di radiazione probabilmente gravitazionale) può attraversare through il vuoto, cioè senza un mezzo. Le onde viaggiano e trasferiscono l'energia proveniente da un punto ad un altro, con poco o nessun spostamento permanente delle particelle del mezzo (ci è poco o nessun trasporto totale collegato); invece ci sono oscillazioni intorno alle posizioni fisse. <br><br> Per molti anni, gli scienziati stanno provando a risolvere il problema del trasferimento di energia da un posto in un altro - energia della luce e particolarmente del suono.";
+?>

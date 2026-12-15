@@ -1,0 +1,323 @@
+html, body
+{
+            height: 0%;
+            margin: 0;
+			align-items: center;
+			place-items: center;
+			justify-content: center;
+			/* text-align: center; */
+}
+body
+{
+	/*
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin: 0;
+	*/
+
+	/* display: flex; */
+	margin: auto ;
+  	justify-content: center;
+  	align-items: center;
+	place-items: center;
+	/* text-align: center; */
+}
+
+/*
+@MEDIA print
+{
+ html, body 
+ {
+  display: none; 
+ }
+}
+*/
+
+.f01
+{
+    /* background-color: rgb(16, 216, 252); */
+    /* padding: 100px; */
+    text-align: left;
+    margin: auto;
+    display: table;
+}
+
+.center
+{
+  /* display: flex; */
+  justify-content: center;
+  align-items: center;
+  place-items: center;
+  text-align: center;
+  margin: auto;
+}
+
+.cattable
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 14px;
+}
+.cattable2
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	border-top: 0px solid #CCCCCC;
+	border-right: 1px solid #CCCCCC;
+	border-bottom: 0px solid #CCCCCC;
+	border-left: 1px solid #CCCCCC;
+}
+.cattable3
+{
+
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	text-align: right;
+	border-top: 0px solid #CCCCCC;
+	border-right: 1px solid #CCCCCC;
+	border-bottom: 1px solid #CCCCCC;
+	border-left: 1px solid #CCCCCC;
+}
+.cattable4
+{
+
+
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	border-top: 1px solid #CCCCCC;
+	border-right: 1px solid #CCCCCC;
+	border-bottom: 1px solid #CCCCCC;
+	border-left: 1px solid #CCCCCC;
+	border-radius: 10px;
+}
+
+.cattable5
+{
+
+
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	border-top: 0px solid #CCCCCC;
+	border-right: 1px solid #CCCCCC;
+	border-bottom: 0px solid #CCCCCC;
+	border-left: 1px solid #CCCCCC;
+}
+
+.cattable6
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	border-top: 1px solid #CCCCCC;
+	border-right: 1px solid #CCCCCC;
+	border-bottom: 1px solid #CCCCCC;
+	border-left: 1px solid #CCCCCC;
+	border-radius: 10px;
+}
+
+a {
+  color: black;
+  font-family: Arial, Geneva, Helvetica, Verdana, sans-serif;
+}
+
+a:hover {
+ /* background-color: aqua; */
+  color: rgb(218, 15, 15);
+  font-family: Arial, Geneva, Helvetica, Verdana, sans-serif;
+}
+
+a:visited {
+    color: rgb(99, 99, 99);
+}
+
+a:focus {
+    color:blue;
+    outline: none;
+}
+
+.blink1
+{
+font-family: Arial, Geneva, Helvetica, Verdana, sans-serif;
+text-align: left;
+color: #c9416e;
+font-size: 14px;
+font-weight: bold;
+}
+
+.blink2
+{
+font-family: Arial, Geneva, Helvetica, Verdana, sans-serif;
+text-align: left;
+color: #000000;
+font-size: 14px;
+font-weight: bold;
+}
+
+.blink3
+{
+font-family: Arial, Geneva, Helvetica, Verdana, sans-serif;
+text-align: right;
+color: #796d71;
+font-size: 14px;
+font-weight: bold;
+}
+
+.blink4
+{
+font-family: Arial, Geneva, Helvetica, Verdana, sans-serif;
+text-align: center;
+color: #c9416e;
+font-size: 14px;
+font-weight: bold;
+}
+
+.blink5
+{
+font-family: Arial, Geneva, Helvetica, Verdana, sans-serif;
+text-align: center;
+color: red;
+font-size: 14px;
+font-weight: bold;
+}
+
+.blink6
+{
+font-family: Arial, Geneva, Helvetica, Verdana, sans-serif;
+text-align: center;
+color: green;
+font-size: 14px;
+font-weight: bold;
+}
+
+.polimore
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	color: #D1D1D1;
+	text-decoration: none;
+}
+
+.polimore2
+{
+	font-family: Arial, Helvetica, sans-serif;
+	text-align: center;
+	font-size: 10px;
+	color: #D1D1D1;
+	text-decoration: none;
+}
+
+.td3 { font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: bold; text-transform: none; text-decoration: none; color: #6699CC; background-color: #CCCCCC; border: 1px groove}
+.td4 { font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: bold; text-transform: none; text-decoration: none; color: #000000; background-color: #E4E4E4; border: 1px groove}
+.td1 { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 14px; font-weight: normal; text-transform: none; color: #333333; background-color: #CCCCCC; border: 2px groove}
+.td2 { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 14px; font-weight: normal; text-transform: none; color: #333333; background-color: #E4E4E4; border: 2px groove}
+
+.innershadow1
+{
+background-image: url("img/polimore.shadow.2.gif");
+background-repeat: repeat-x;
+height: 38px;
+}
+
+.innershadow2
+{
+background-image: url("img/polimore.shadow.3.gif");
+background-repeat: repeat-x;
+height: 28px;
+}
+
+.innershadow3
+{
+background-image: url("img/polimore.shadow.2.gif");
+background-repeat: repeat-x;
+height: 25px;
+}
+
+.innershadow4
+{
+background-image: url("img/polimore.shadow.1.gif");
+background-repeat: repeat-x;
+height: 20px;
+}
+
+.innershadow5
+{
+background-image: url("img/polimore.shadow.3.gif");
+background-repeat: repeat-x;
+height: 20px;
+}
+
+.innershadow6
+{
+background-image: url("img/polimore.shadow.4.gif");
+background-repeat: repeat-x;
+height: 25px;
+}
+
+.innershadow7
+{
+background-image: url("img/polimore.shadow.7.gif");
+background-repeat: repeat-x;
+height: 20px;
+}
+
+.innershadow8
+{
+background-image: url("img/polimore.shadow.8.gif");
+background-repeat: repeat-x;
+height: 25px;
+}
+
+.innershadow9
+{
+background-image: url("img/polimore.shadow.10.gif");
+background-repeat: repeat-x;
+height: 20px;
+}
+
+.innershadow10
+{
+background-image: url("img/polimore.shadow.9.gif");
+background-repeat: repeat-x;
+height: 25px;
+}
+
+.innershadow11
+{
+background-image: url("img/polimore.shadow.11.gif");
+background-repeat: repeat-x;
+height: 20px;
+}
+
+.innershadow12
+{
+background-image: url("img/polimore.shadow.12.gif");
+background-repeat: repeat-x;
+height: 25px;
+}
+
+.innershadow14
+{
+background-image: url("img/polimore.shadow.14.gif");
+background-repeat: repeat-x;
+height: 20px;
+}
+
+.innershadow15
+{
+background-image: url("img/polimore.shadow.15.gif");
+background-repeat: repeat-x;
+height: 25px;
+}
+
+.innershadow16
+{
+background-image: url("img/polimore.shadow.16.gif");
+background-repeat: repeat-x;
+height: 20px;
+}
+
+.innershadow17
+{
+background-image: url("img/polimore.shadow.17.gif");
+background-repeat: repeat-x;
+height: 25px;
+}

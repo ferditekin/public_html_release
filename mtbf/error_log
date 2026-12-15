@@ -1,0 +1,176 @@
+[01-Jul-2014 08:37:03 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[02-Jul-2014 02:58:42 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[03-Jul-2014 00:46:57 America/Chicago] PHP Warning:  Division by zero in /home1/polimore/public_html/mtbf/form/calculate.10901.php on line 28
+[06-Jul-2014 21:35:50 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[07-Jul-2014 02:31:40 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[08-Jul-2014 04:02:54 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[11-Jul-2014 04:39:33 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[12-Jul-2014 05:48:56 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[18-Jul-2014 12:07:22 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[19-Jul-2014 12:53:47 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (2) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[27-Jul-2014 09:20:53 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[27-Jul-2014 09:24:28 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[30-Jul-2014 21:28:33 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[30-Jul-2014 22:52:15 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[31-Jul-2014 09:25:19 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[01-Aug-2014 14:42:07 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[01-Aug-2014 14:43:34 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[03-Aug-2014 23:50:00 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[06-Aug-2014 06:15:13 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:15:16 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:15:16 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:15:17 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:15:19 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:15:21 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:15:21 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:15:21 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:15:23 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:15:25 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:15:25 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:15:28 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:15:29 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:16:31 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:18:15 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:18:15 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:18:19 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:18:19 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:18:20 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:18:24 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:18:24 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:18:28 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:18:28 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:18:32 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:18:32 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:25:48 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:31:41 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:32:23 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:38:27 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:39:23 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:39:24 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:39:24 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:39:25 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:39:29 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:39:47 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:40:20 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:40:26 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:40:26 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:40:26 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:40:48 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:41:09 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:41:20 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:41:20 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:41:20 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[06-Aug-2014 06:41:20 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[11-Aug-2014 02:56:20 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[11-Aug-2014 02:58:32 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[11-Aug-2014 02:58:56 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[11-Aug-2014 03:06:31 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[11-Aug-2014 03:09:19 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[11-Aug-2014 03:10:45 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[11-Aug-2014 03:11:08 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[11-Aug-2014 03:20:24 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[11-Aug-2014 03:20:54 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[12-Aug-2014 02:29:30 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[12-Aug-2014 02:29:42 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[12-Aug-2014 02:30:00 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[12-Aug-2014 02:38:17 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[12-Aug-2014 02:38:23 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[12-Aug-2014 02:38:42 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[12-Aug-2014 02:43:58 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[12-Aug-2014 02:43:58 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[12-Aug-2014 02:43:59 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[12-Aug-2014 02:43:59 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[12-Aug-2014 02:44:00 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[12-Aug-2014 02:44:01 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[12-Aug-2014 02:44:52 America/Chicago] PHP Warning:  mysql_connect(): Lost connection to MySQL server at 'waiting for initial communication packet', system error: 95 in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[12-Aug-2014 02:53:25 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[12-Aug-2014 02:54:26 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (11) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[15-Aug-2014 03:56:50 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[01-Sep-2014 21:37:27 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[01-Sep-2014 22:01:48 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[02-Sep-2014 03:18:04 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[02-Sep-2014 03:27:30 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[06-Sep-2014 00:08:44 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (2) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[07-Sep-2014 03:33:20 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (2) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[08-Sep-2014 09:26:12 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[16-Sep-2014 01:45:32 America/Chicago] PHP Warning:  Division by zero in /home1/polimore/public_html/mtbf/form/calculate.10901.php on line 28
+[16-Sep-2014 01:56:03 America/Chicago] PHP Warning:  Division by zero in /home1/polimore/public_html/mtbf/form/calculate.10901.php on line 28
+[16-Sep-2014 01:56:54 America/Chicago] PHP Warning:  Division by zero in /home1/polimore/public_html/mtbf/form/calculate.10901.php on line 28
+[16-Sep-2014 01:57:02 America/Chicago] PHP Warning:  Division by zero in /home1/polimore/public_html/mtbf/form/calculate.10901.php on line 28
+[16-Sep-2014 01:57:12 America/Chicago] PHP Warning:  Division by zero in /home1/polimore/public_html/mtbf/form/calculate.10901.php on line 28
+[16-Sep-2014 01:57:28 America/Chicago] PHP Warning:  Division by zero in /home1/polimore/public_html/mtbf/form/calculate.10901.php on line 28
+[16-Sep-2014 01:57:43 America/Chicago] PHP Warning:  Division by zero in /home1/polimore/public_html/mtbf/form/calculate.10901.php on line 28
+[16-Sep-2014 02:33:29 America/Chicago] PHP Warning:  Division by zero in /home1/polimore/public_html/mtbf/form/calculate.10901.php on line 28
+[16-Sep-2014 02:33:30 America/Chicago] PHP Warning:  Division by zero in /home1/polimore/public_html/mtbf/form/calculate.10901.php on line 28
+[17-Sep-2014 09:01:55 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[17-Sep-2014 09:02:29 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[17-Sep-2014 09:03:20 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[23-Sep-2014 01:59:42 America/Chicago] PHP Warning:  Division by zero in /home1/polimore/public_html/mtbf/form/calculate.513.php on line 24
+[23-Sep-2014 02:00:30 America/Chicago] PHP Warning:  Division by zero in /home1/polimore/public_html/mtbf/form/calculate.513.php on line 24
+[24-Sep-2014 00:05:35 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (2) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[25-Sep-2014 11:35:45 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[25-Sep-2014 11:37:49 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[25-Sep-2014 11:37:50 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[25-Sep-2014 11:47:46 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 324
+[25-Sep-2014 11:56:29 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[25-Sep-2014 11:58:13 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[25-Sep-2014 12:00:11 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 324
+[25-Sep-2014 12:00:18 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[25-Sep-2014 12:00:57 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[25-Sep-2014 12:01:33 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[25-Sep-2014 12:01:36 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[25-Sep-2014 12:04:06 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[27-Sep-2014 06:25:36 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[27-Sep-2014 07:17:03 America/Chicago] PHP Warning:  Division by zero in /home1/polimore/public_html/mtbf/include/libconstantlist.php on line 87
+[08-Oct-2014 06:31:14 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[08-Oct-2014 09:47:08 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[08-Oct-2014 09:47:09 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[08-Oct-2014 09:47:10 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[08-Oct-2014 09:47:11 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[08-Oct-2014 09:47:11 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[08-Oct-2014 09:47:12 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[08-Oct-2014 09:47:12 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[08-Oct-2014 09:47:12 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[08-Oct-2014 09:47:13 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[08-Oct-2014 09:51:41 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[08-Oct-2014 19:43:06 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (2) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[08-Oct-2014 19:43:09 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (2) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[08-Oct-2014 19:55:18 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (2) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[08-Oct-2014 19:55:24 America/Chicago] PHP Warning:  mysql_connect(): Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (2) in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[13-Oct-2014 15:33:51 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[15-Oct-2014 11:20:44 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[15-Oct-2014 11:21:39 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[15-Oct-2014 11:23:14 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 324
+[15-Oct-2014 11:23:36 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 324
+[15-Oct-2014 11:24:41 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 324
+[15-Oct-2014 11:25:18 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 324
+[15-Oct-2014 11:25:18 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[15-Oct-2014 11:25:52 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[15-Oct-2014 11:26:11 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[15-Oct-2014 11:26:12 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 324
+[15-Oct-2014 11:26:14 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[15-Oct-2014 11:26:16 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[15-Oct-2014 11:26:22 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[15-Oct-2014 11:26:26 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[15-Oct-2014 11:26:32 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[15-Oct-2014 11:26:37 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[15-Oct-2014 11:26:38 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[15-Oct-2014 11:26:39 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 324
+[15-Oct-2014 11:26:52 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[15-Oct-2014 11:28:15 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[15-Oct-2014 11:29:03 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[15-Oct-2014 11:29:28 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[15-Oct-2014 11:29:47 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 324
+[15-Oct-2014 11:32:18 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[15-Oct-2014 11:32:41 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 210
+[15-Oct-2014 11:34:28 America/Chicago] PHP Warning:  mysql_connect(): Too many connections in /home1/polimore/public_html/mtbf/include/libsql.php on line 324
+[16-Oct-2014 09:31:16 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[16-Oct-2014 09:34:14 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[16-Oct-2014 11:10:30 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[16-Oct-2014 11:17:25 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[16-Oct-2014 11:17:57 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[16-Oct-2014 12:04:31 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[16-Oct-2014 16:35:13 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[17-Oct-2014 04:18:03 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[30-Oct-2014 02:34:12 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23
+[30-Oct-2014 02:38:24 America/Chicago] PHP Fatal error:  Call to undefined function session_register() in /home1/polimore/public_html/mtbf/include/libsecurity.php on line 23

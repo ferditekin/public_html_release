@@ -1,0 +1,40 @@
+<?php
+$_LANG = [];
+$_LANG['Language'] = 'tr';
+$_LANG['LanguageLong'] = 'Dil';
+$_LANG['Copyright'] = 'Telif hakkı';
+$_LANG['AllRightsReserved'] = 'Tüm hakları saklıdır.';
+$_LANG['SponsorLinks'] = 'Sponsor bağlantılar';
+$_LANG['Back'] = 'Geri';
+$_LANG['Forward'] = 'İleri';
+$_LANG['Up'] = 'Yukarı';
+$_LANG['Bookmark'] = 'Sık kullanılanlar';
+$_LANG['Pdf'] = 'Pdf';
+$_LANG['Rss'] = 'Rss';
+$_LANG['Print'] = 'Yazdır';
+$_LANG['Xhtml'] = 'XHTML';
+$_LANG['RelatedPages'] = 'Benzer sayfalar';
+$_LANG['RelatedPage'] = 'Orjinal Sayfaya Git';
+$_LANG['Canonical'] = 'index.php';
+$_LANG['PageNumber'] = 'Sayfa';
+$_LANG['Barcode'] = 'Barcode';
+
+//$_LANG[0];
+$_LANG[0] = [];
+$_LANG[0]['primenumberfinding']  = 'Asal sayılar bulunuyor...';
+$_LANG[0]['axvalue']  = 'ax başlanğıç değeri -n to n';
+$_LANG[0]['b0value']  = '..0 yatay aralık değeri';
+$_LANG[0]['bnvalue']  = '..n yatay aralık değeri';
+$_LANG[0]['calculateprimes']  = 'Asalları Hesapla';
+$_LANG[0]['Xrange']  = 'X dikey aralık değeri';
+$_LANG[0]['visual']  = 'sonuçları görselleştirme ile birlikte göster';
+$_LANG[0]['primes']  = 'ASALLAR';
+$_LANG[0]['p_mex']  = 'TEK (P_MEX) olan asal sayılar.';
+$_LANG[0]['p_fex_mox_fox']  = 'ÇİFT veya TEK olup, P_MEX olmayan (P_FEX, P_FOX, P_MOX 2 asalı hariç) asal sayılar.';
+$_LANG[0]['primecount'] = 'Toplam P_MEX asal oranı';
+$_LANG[0]['percentage'] = 'yüzdelik dilimler';
+$_LANG[0]['executed'] = 'toplam işlem süresi';
+$_LANG[0]['seconds'] = 'saniye';
+$_LANG[0]['primevicc'] = 'Asal Vector Renkli Grafik Sınıfı';
+$_LANG[0]['primevicbw'] = 'Asal Vector Siyah/Beyaz Grafik Sınıfı';
+?>

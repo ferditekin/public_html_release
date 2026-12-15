@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "主要な水晶変化";
+$Message = "Chalcedony: 白か軽く着色された材料のために使用されて概要にただがcryptocrystallineの水晶。 さもなければ特定の名前は使用される。 <br/><br/> 瑪瑙: 半透明なバンドを付けられたChalcedony <br/><br/> オニックス: バンドがサイズでまっすぐ、平行一貫しているところ瑪瑙。 <br/><br/> 碧玉: 不潔な不透明なchalcedony <br/><br/> Aventurine: 小さい包含(通常雲母)が付いている半透明なchalcedonyその微光。 <br/><br/> 虎眼石: chatoyancyを表わす繊維状の水晶。 <br/><br/> 石水晶: 無色ゆとり <br/><br/> ルビー色の水晶: 水晶ガラスのように深紅色は、太陽エネルギーの広大な量を吸収する <br/><br/> 紫色: 透明な紫色 <br/><br/> レモン色: 赤みがかったオレンジ色への黄色、緑がかった黄色 <br/><br/> Prasiolite: 透明な真新しい緑 <br/><br/> ローズ水晶: 、半透明ピンク、diasterismを表示するかもしれない <br/><br/> 水晶、か雪の水晶を搾り出しなさい: 不透明に半透明な白はdiasterismを表示するかもしれない <br/><br/> 煙水晶: 透明なブラウン <br/><br/> Morion: Dark-brown、不透明 <br/><br/> Carnelian: 半透明な赤みがかったオレンジ色のchalcedony";
+?>

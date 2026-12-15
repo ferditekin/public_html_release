@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Motors";
+$Message = "Types of motors include: <br/>   &nbsp&nbsp&nbsp&nbsp* Electric motor, a machine that converts electricity into a mechanical motion. <br/>   &nbsp&nbsp&nbsp&nbsp* Thermodynamic motor or heat engine, a machine that converts heat into mechanical motion. <br/>   &nbsp&nbsp&nbsp&nbsp* Molecular motors, the essential agents of movement in living organisms <br/>   &nbsp&nbsp&nbsp&nbsp* Pneumatic motor, a machine that converts the energy of compressed air into mechanical motion. <br/>   &nbsp&nbsp&nbsp&nbsp* Hydraulic motor a machine that converts the energy of pressurized liquid flow into mechanical motion. <br/>   &nbsp&nbsp&nbsp&nbsp* Synthetic molecular motors or nanomotors.";
+?>

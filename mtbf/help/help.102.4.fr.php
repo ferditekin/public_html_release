@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Diode";
+$Message = "Dans l'électronique, une diode est un composant qui limite la direction du mouvement des porteurs de charge. Essentiellement, elle permet à un courant électrique d'entrer dans une direction, mais le bloque dans la direction opposée. Ainsi, la diode peut être considérée comme version électronique d'un clapet anti-retour. Les circuits qui exigent l'écoulement courant dans seulement une direction incluront typiquement une ou plusieurs diodes dans la conception de circuit. <br/> <br/> Diodes tôt incluses « favori du chat » cristaux et dispositifs de tube à vide (appelés les valves thermoïoniques dans l'anglais britannique). Aujourd'hui les diodes les plus communes sont faites à partir des matériaux de semi-conducteur tels que le silicium ou le germanium.";
+?>

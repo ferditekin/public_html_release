@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Cristal del cuarzo";
+$Message = "El cuarzo es uno de los minerales mas comunes de la corteza continental de la tierra. Pertenece al sistema cristalino hexagonal, y se compone de tetrahedra de la silicona (SiO<sub>2</sub>). El cuarzo tiene una dureza de 7 en la escala de Mohs. La densidad es 2.65 g/cm<sup>3</sup>. La forma típica es un prisma six-sided que termina en pirámides six-sided, aunque éstos se hermanan a menudo, torcido, o tan masivo que solamente la parte de la forma es evidente de un espécimen minado. Una cama es además una forma común, particularmente para las variedades tales como amethyst, donde los cristales crecen para arriba de una matriz y solamente una pirámide de la terminación está así presente. Un geode del cuarzo consiste en una roca hueco (generalmente con una forma aproximadamente esférica) con una base alineada con una cama de cristales.";
+?>

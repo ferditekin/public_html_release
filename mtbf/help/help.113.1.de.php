@@ -1,0 +1,4 @@
+﻿<?php
+$Title = "Elektrischer Anschluß";
+$Message = "Ein elektrischer Anschluß zwischen getrennten Punkten erlaubt den Fluß der Elektronen, (Strom). Ein Paar Anschlüsse ist für einen Stromkreis erforderlich. <br/><br/> Zwischen Punkten mit einem Niederspannung Unterschied zwischen ihnen, kann Gleichstromfluß durch einen Schalter gesteuert werden. Jedoch wenn die Punkte nicht angeschlossen werden, und der Spannung Unterschied zwischen jenen Punkten ist stark genug, tritt elektrische Ionisierung der Atmosphäre auf, und gegenwärtiger Fluß neigt, entlang dem Weg wenigen Widerstandes aufzutreten.";
+?>

@@ -1,7 +1,6 @@
-PROJECTs Folders: 
- 0$ ~/ 
- 0$ ~/ WORKSPACEs
- 0$ ~/ WORKSPACEs
+PROJECTs Folders:   
+ 0$ ~/ WORKSPACEs  
+ 0$ ~/ WORKSPACEs  
  1$ ~/Hyper Plane Development Studio  
  1$ ~/Hyper Plane Development Studio/... (DOWNLINK, UPLINK, Global)  
  2$ ~/Geospatial Space Graphics  

@@ -29,3 +29,13 @@ PROJECTs NAME:
 PROJECTs DETAILs: 
  All my projects have a multilingual publishing infrastructure. It has its own interdisciplinary. It has an all infrastructures (My CORE FRAMEWORKs) that I developed myself. Please contact me for the DATABASEs files. 
 
+
+Our sales/installation methods: 
+ * Annual 1 year  rental.
+  + Your installation procedure belongs to us, no installation.
+  + The domain name, and hosting belong to us. 
+ * Annual 1 year sponsorship, 
+  + Server and domain name belong to your, need installation.
+  + The remote connection method for installation is up to you.
+ 
+

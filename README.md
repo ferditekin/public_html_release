@@ -1,12 +1,8 @@
 PROJECTs Folders: 
  0$ ~/1$ ~/Hyper Plane Development Studio 
- 
- 1$ ~/Hyper Plane Development Studio/... (DOWNLINK, UPLINK, Global) 
- 
- 2$ ~/Geospatial Space Graphics 
- 
- 2$ ~/Geospatial Space Graphics/... (DOWNLINK, Uplink, Global)  
- 
+ 1$ ~/Hyper Plane Development Studio/... (DOWNLINK, UPLINK, Global)  
+ 2$ ~/Geospatial Space Graphics  
+ 2$ ~/Geospatial Space Graphics/... (DOWNLINK, Uplink, Global)   
  3$ ~/public_html/Multilingual Web Platforms/Frameworks (COMPLETE) 
  
  3$ ~/public_html/... (Downlink, UPLINK, GLOBAL) 

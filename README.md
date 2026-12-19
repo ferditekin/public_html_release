@@ -41,10 +41,11 @@ PROJECTs DETAILs:
 ----------------------------------------- 
 Our SALEs/INSTALLATIONs METHODs: 
 ----------------------------------------- 
- * Annual 1 year rental.
-  + Your installation procedure belongs to us, no installation.
-  + The domain name, and hosting belong to us. 
- * Annual 1 year sponsorship. 
-  + Server and domain name belong to your, need installation.
-  + The remote connection method for installation is up to you.
+ Annual 1 year rental: 
+  * Your installation procedure belongs to us, no installation. 
+  * The domain name, and hosting belong to us. 
+  
+ Annual 1 year sponsorship:
+  * Server and domain name belong to your, need installation.
+  * The remote connection method for installation is up to you.
 -----------------------------------------  

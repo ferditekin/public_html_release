@@ -3,8 +3,6 @@ PROJECTs CREATOR:
  * Computer Engineer, BSc, MSc. 
  * Date: From 2003 to the present day. 
  
- 
-
 PROJECTs Folders:   
  0$ ~/ WORKSPACEs  
  0$ ~/ WORKSPACEs  
@@ -33,8 +31,7 @@ PROJECTs NAME:
  6. TRANSPORT Contracted Transportations Agreement (update pending...) 
  7. SHOPPING Basket (update complete) 
  
-PROJECTs DETAILs: 
- All my projects have a multilingual publishing infrastructure. It has its own interdisciplinary. It has an all infrastructures (My CORE FRAMEWORKs) that I developed myself. Please contact me for the DATABASEs files. 
+PROJECTs DETAILs: All my projects have a multilingual publishing infrastructure. It has its own interdisciplinary. It has an all infrastructures (My CORE FRAMEWORKs) that I developed myself. Please contact me for the DATABASEs files. 
 
 CONFIGURATION FILEs: "include/libpage.php", "shopping/connect.php", "mtbf/include/libpage.php", "refund/include/libpage.php", "transport/include/libpage.php".
 

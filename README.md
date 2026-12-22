@@ -36,9 +36,9 @@ PROJECTs NAME:
 PROJECTs DETAILs: 
  All my projects have a multilingual publishing infrastructure. It has its own interdisciplinary. It has an all infrastructures (My CORE FRAMEWORKs) that I developed myself. Please contact me for the DATABASEs files. 
 
-
 CONFIGURATION FILEs: "include/libpage.php", "shopping/connect.php", "mtbf/include/libpage.php", "refund/include/libpage.php", "transport/include/libpage.php".
-CONFIGURATIN VARIABLEs: $template = "????????", $HOSTNAME = "????????", $DOCROOT = "????????", $BASENAME = "????????".
+
+CONFIGURATION VARIABLEs: $template = "????????", $HOSTNAME = "????????", $DOCROOT = "????????", $BASENAME = "????????".
 
 ----------------------------------------- 
 Our SALEs/INSTALLATIONs METHODs: 
